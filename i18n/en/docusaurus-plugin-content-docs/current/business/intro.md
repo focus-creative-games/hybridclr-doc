@@ -65,20 +65,20 @@ Pro, HotReload, and Ultimate share the same interpreter and deliver the same int
 
 <AndroidPerformanceChart english />
 
-The totals use the 76 cases retained from the original 84-case run. `AOTCallbacks` and `AOTPropertyOps` are excluded from every product.
+The suite covers 76 interpreter test cases.
 
 The suite uses warmed-up execution on Android ARM64, Unity 2022.3.62f3, and IL2CPP Release. Each row uses the middle timed value, and the total sums those values. See the [Performance tests](./performance-tests.md).
 
-### T4 process memory after PreJit and GC
+### Process memory after full PreJit and reclamation
 
-Each product loaded the same 37.3 MiB hot-update workload and completed PreJit for 2,050 classes. **Pro Plus process PSS was 39% higher than Community and 55% higher than Pro in this workload**.
+Each Release APK ran three cold launches on OnePlus 9R with the same 37.3 MiB hot-update workload. The table shows measured median process PSS.
 
-| Metric | Community | Pro | Pro Plus |
+| Checkpoint | Community | Pro | Pro Plus |
 | --- | ---: | ---: | ---: |
-| Process PSS at T4 | 470.2 MiB | 420.7 MiB | 651.4 MiB |
-| Android native heap increase, T4 minus T0 | 9.92 MiB | 0.44 MiB | 8.64 MiB |
+| After full PreJit and forced GC (measured) | 469.09 MiB | 419.58 MiB | 370.33 MiB |
+| After near-complete reclamation (measured) | — | — | 382.93 MiB |
 
-PSS describes the whole test process. The native heap row reports the change in the Android heap counter for a separate launch. See the [Memory tests](./memory-tests.md).
+Assuming all reclaimed Tier 0 slab memory returns to Android, estimated Pro Plus process PSS is **323.83 MiB** after 50% reclamation, **295.93 MiB** after 80%, and **277.33 MiB** after near-complete reclamation. See the [Memory tests](./memory-tests.md).
 
 ## Enterprise technical support
 

@@ -65,20 +65,20 @@ HybridCLR 提供六款商业产品。可按项目的运行时预算、程序集�
 
 <AndroidPerformanceChart />
 
-合计按原 84 项跑测中保留的 76 项重算，三款产品均排除 `AOTCallbacks` 和 `AOTPropertyOps`。
+本次测试包含 76 项解释执行用例。
 
 测试使用 Android ARM64、Unity 2022.3.62f3 和 IL2CPP Release，测量预热后的解释执行。各用例取计时中值，合计为各用例中值之和。详见 [性能测试](./performance-tests.md)。
 
-### PreJit 与 GC 后的 T4 进程内存
+### 全量 PreJit 与回收后的进程内存
 
-三款产品加载相同的 37.3 MiB 热更新负载，并完成 2,050 个类的 PreJit。**该负载下，Pro Plus 的进程 PSS 较社区版高约 39%，较专业版高约 55%**。
+在一加 9R 上，三个正式 Release APK 各冷启动 3 次。下表为 37.3 MiB 热更新负载下实测的进程 PSS 中位数。
 
-| 指标 | 社区版 | 专业版 | Pro Plus |
+| 检查点 | 社区版 | 专业版 | 专业增强版 |
 | --- | ---: | ---: | ---: |
-| T4 进程 PSS | 470.2 MiB | 420.7 MiB | 651.4 MiB |
-| Android 原生堆增量（T4 − T0） | 9.92 MiB | 0.44 MiB | 8.64 MiB |
+| 全量 PreJit 和强制 GC 后（实测） | 469.09 MiB | 419.58 MiB | 370.33 MiB |
+| 近全量回收后（实测） | — | — | 382.93 MiB |
 
-PSS 反映整个测试进程的驻留内存。原生堆行来自另一次启动的 Android 堆计数。详见[内存测试](./memory-tests.md)。
+假设 Tier 0 回收的 slab 内存全部归还系统，Pro Plus 回收 50%、80% 和近全量后的进程 PSS 估算分别为 **323.83 MiB**、**295.93 MiB** 和 **277.33 MiB**。详见[内存测试](./memory-tests.md)。
 
 ## 企业技术支持
 

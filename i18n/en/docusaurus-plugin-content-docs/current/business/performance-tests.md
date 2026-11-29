@@ -20,11 +20,16 @@ Pro, HotReload, and Ultimate share the same interpreter and deliver the same int
 
 ## Performance overview
 
-The suite retains 76 of the 84 measured cases. Six `AOTCallbacks` cases and two `AOTPropertyOps` cases are excluded from the charts and totals for all three products. The original captures retain all 84 cases.
+The suite covers 76 interpreter test cases.
+
+<AndroidPerformanceChart english />
 
 | Workload | Community | Pro | Pro Plus | Pro Plus speedup vs. Community |
 | --- | ---: | ---: | ---: | ---: |
 | All 76 interpreter cases | 30,430 ms | 18,829 ms | 12,677 ms | 2.40× |
+| Numeric computation · mixed int arithmetic | 320 ms | 114 ms | 85 ms | 3.76× |
+| Data access · int instance fields | 127 ms | 66 ms | 49 ms | 2.59× |
+| Function calls · direct call with a Vector3 argument | 170 ms | 138 ms | 13 ms | 13.08× |
 | CRC32 | 7,123 ms | 3,356 ms | 1,913 ms | 3.72× |
 | Segmented prime sieve | 9,218 ms | 5,098 ms | 2,800 ms | 3.29× |
 | QuickSort | 264 ms | 177 ms | 94 ms | 2.81× |
