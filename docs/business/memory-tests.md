@@ -6,6 +6,8 @@ title: '内存测试'
 
 **测试平台为 Android ARM64，设备为一加 9R，系统为 Android 14。**
 
+[在 GitHub 查看并复现性能与内存测试](https://github.com/focus-creative-games/business-vs-community)
+
 三款产品加载相同的 37.3 MiB 热更新负载，并完成 2,050 个类的 PreJit。**该负载下，Pro Plus 的进程 PSS 较社区版高约 39%，较 Pro 高约 55%**。
 
 每款产品独立启动。社区版在 T1 加载 AOT 补充元数据，Pro 和 Pro Plus 跳过这一步。T0 至 T4 记录的是 Android 原生堆已分配字节数。

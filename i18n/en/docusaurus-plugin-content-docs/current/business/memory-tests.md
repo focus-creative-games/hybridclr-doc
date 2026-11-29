@@ -6,6 +6,8 @@ title: 'Memory tests'
 
 **Test platform: Android ARM64 · OnePlus 9R · Android 14**
 
+[View and reproduce the performance and memory tests on GitHub](https://github.com/focus-creative-games/business-vs-community)
+
 Each product loaded the same 37.3 MiB hot-update workload and completed PreJit for 2,050 classes. **Pro Plus process PSS was 39% higher than Community and 55% higher than Pro in this workload**.
 
 Each product ran separately. Community loaded supplemental AOT metadata at T1. Pro and Pro Plus skipped that step. Android's allocated native heap counter was sampled at T0 through T4.

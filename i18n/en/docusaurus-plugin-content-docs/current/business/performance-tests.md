@@ -8,6 +8,8 @@ import AndroidPerformanceChart from '@site/src/components/AndroidPerformanceChar
 
 **Test platform: Android ARM64 · OnePlus 9R · Android 14**
 
+[View and reproduce the performance and memory tests on GitHub](https://github.com/focus-creative-games/business-vs-community)
+
 The three APKs ran on OnePlus 9R (LE2100), Android 14, with Unity 2022.3.62f3 and IL2CPP Release. The test assemblies matched across products at the method IL level.
 
 Each product ran in a separate launch. Cases use five warm-up iterations and five timed iterations by default. Results use the middle timed value. Totals sum those values and reflect the mix of this suite.

@@ -8,6 +8,8 @@ import AndroidPerformanceChart from '@site/src/components/AndroidPerformanceChar
 
 **测试平台为 Android ARM64，设备为一加 9R，系统为 Android 14。**
 
+[在 GitHub 查看并复现性能与内存测试](https://github.com/focus-creative-games/business-vs-community)
+
 使用一加 9R（LE2100）、Android 14、Unity 2022.3.62f3 和 IL2CPP Release。三款产品的测试程序集在方法 IL 层面一致。
 
 每款产品独立启动一次。每项用例默认预热五次、计时五次。表中单项采用计时中值，套件合计为中值之和，反映该套件的负载构成。
