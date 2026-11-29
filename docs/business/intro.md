@@ -14,7 +14,7 @@ import AndroidPerformanceChart from '@site/src/components/AndroidPerformanceChar
 
 - [Tier 分级 IR 与解释执行优化](./features/tiered-ir.md)对热点代码应用更深入的优化，适合关注热更新 CPU 开销的项目。
 - [运行时内存优化](./features/plus-memory.md)压缩解释函数体和元数据，并支持回收无用解释函数。
-- [代码安全](./features/code-security.md)。Plus 产品提供增强版 Obfuz，并支持自定义 DLL 元数据与解释器指令集。
+- [代码安全](./features/code-security.md)。Plus 产品中的该项能力待实现。
 - **[程序集热重载](./features/hotreloadassembly.md)** 由 **HotReload 和 HotReload Plus** 提供，支持在运行中卸载和替换程序集。
 - **[差分混合执行（DHE）](./features/differentialhybridexecution.md)** 由 **Ultimate 和 Ultimate Plus** 提供，让符合条件的未改动函数继续执行 AOT 原生代码。
 
@@ -28,14 +28,13 @@ HybridCLR 提供六款商业产品。可按项目的运行时预算、程序集�
 | [完全泛型共享](./features/fullgenericsharing.md) | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [程序集加载速度优化](./features/assemblyloadoptimization.md) | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [Hotfix 动态热修复](./features/hotfix.md) | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [含解释器堆栈的崩溃日志](./features/crashreport.md) | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [新一代的Runtime架构](./features/plus-runtime.md) | — | — | — | — | ✓ | ✓ | ✓ |
 | [标准解释性能优化](./features/basicoptimization.md) | — | 旧实现 | 旧实现 | 旧实现 | 由分级 IR 接替 | 由分级 IR 接替 | 由分级 IR 接替 |
 | [Tier 分级 IR](./features/tiered-ir.md) | — | — | — | — | ✓ | ✓ | ✓ |
 | [元数据优化](./features/metadataoptimization.md) | — | 旧实现 | 旧实现 | 旧实现 | 见 Plus 内存优化 | 见 Plus 内存优化 | 见 Plus 内存优化 |
 | [解释器内存优化](./features/plus-memory.md) | — | — | — | — | ✓ | ✓ | ✓ |
 | [解释函数内存回收](./features/plus-memory.md) | — | — | — | — | ✓ | ✓ | ✓ |
-| [代码安全](./features/code-security.md) | — | [旧实现](./features/basicencryption.md) | 旧实现 | 旧实现 | 增强版 Obfuz | 增强版 Obfuz | 增强版 Obfuz |
+| [代码安全](./features/code-security.md) | — | [旧实现](./features/basicencryption.md) | 旧实现 | 旧实现 | 待实现 | 待实现 | 待实现 |
 | [程序集访问控制](./features/accesspolicy.md) | — | — | ✓ | — | — | ✓ | — |
 | **[程序集热重载](./features/hotreloadassembly.md)** | — | — | **独有** | — | — | **独有** | — |
 | **[差分混合执行（DHE）](./features/differentialhybridexecution.md)** | — | — | — | **独有** | — | — | **独有** |

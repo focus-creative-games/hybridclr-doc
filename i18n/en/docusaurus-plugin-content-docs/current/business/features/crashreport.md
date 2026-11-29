@@ -1,15 +1,9 @@
 ---
 title: 'Crash Logs with Interpreter Stack Information'
-description: 'Community version crashes do not include interpreter stack information, making it difficult for online projects to locate errors.'
+description: 'This feature has been removed from all HybridCLR editions.'
 slug: /business/crashreport
 ---
 
 # Crash Logs with Interpreter Stack Information
 
-Community version crashes do not include interpreter stack information, making it difficult for online projects to locate errors. The commercial version adds richer interpreter stack information when crashing, making it easier to locate problems.
-
-The log looks like this:
-
-![crashlog](/img/hybridclr/crashlog.jpg)
-
-
+This feature has been removed from all HybridCLR editions.

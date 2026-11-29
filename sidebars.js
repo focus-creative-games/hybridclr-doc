@@ -158,7 +158,6 @@ const sidebars = {
             'business/features/metadataoptimization',
             'business/features/hotfix',
             'business/features/assemblyloadoptimization',
-            'business/features/crashreport',
             'business/features/basicoptimization',
             'business/features/advancedoptimization',
             'business/features/basicencryption',

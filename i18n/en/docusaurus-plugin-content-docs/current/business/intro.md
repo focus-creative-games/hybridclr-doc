@@ -14,7 +14,7 @@ HybridCLR offers commercial products and technical services for different game d
 
 - [Tiered IR and interpreter optimization](./features/tiered-ir.md) gives hot code deeper optimization passes.
 - [Runtime memory optimizations](./features/plus-memory.md) reduce memory used by interpreter function bodies and metadata, and support reclamation of unused interpreter code.
-- [Code security](./features/code-security.md) in Plus products includes enhanced Obfuz, custom DLL metadata, and a customizable interpreter instruction set.
+- [Code security](./features/code-security.md) is pending implementation in the Plus editions.
 - **[Assembly hot reload](./features/hotreloadassembly.md)** is exclusive to **HotReload and HotReload Plus**. It lets projects unload and replace assemblies at runtime.
 - **[Differential Hybrid Execution (DHE)](./features/differentialhybridexecution.md)** is exclusive to **Ultimate and Ultimate Plus**. Eligible unchanged functions continue to execute as native AOT code.
 
@@ -28,14 +28,13 @@ HybridCLR offers six commercial products. Choose based on your runtime budget, a
 | [Full generic sharing](./features/fullgenericsharing.md) | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [Faster assembly loading](./features/assemblyloadoptimization.md) | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [Runtime hotfixes](./features/hotfix.md) | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [Crash logs with interpreter stack traces](./features/crashreport.md) | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [New runtime architecture](./features/plus-runtime.md) | — | — | — | — | ✓ | ✓ | ✓ |
 | [Standard interpreter optimization](./features/basicoptimization.md) | — | Previous implementation | Previous implementation | Previous implementation | Replaced by tiered IR | Replaced by tiered IR | Replaced by tiered IR |
 | [Tiered IR](./features/tiered-ir.md) | — | — | — | — | ✓ | ✓ | ✓ |
 | [Metadata optimization](./features/metadataoptimization.md) | — | Previous implementation | Previous implementation | Previous implementation | See Plus memory optimizations | See Plus memory optimizations | See Plus memory optimizations |
 | [Interpreter memory optimizations](./features/plus-memory.md) | — | — | — | — | ✓ | ✓ | ✓ |
 | [Interpreter function memory reclamation](./features/plus-memory.md) | — | — | — | — | ✓ | ✓ | ✓ |
-| [Code security](./features/code-security.md) | — | [Previous implementation](./features/basicencryption.md) | Previous implementation | Previous implementation | Enhanced Obfuz | Enhanced Obfuz | Enhanced Obfuz |
+| [Code security](./features/code-security.md) | — | [Previous implementation](./features/basicencryption.md) | Previous implementation | Previous implementation | Pending implementation | Pending implementation | Pending implementation |
 | [Assembly access control](./features/accesspolicy.md) | — | — | ✓ | — | — | ✓ | — |
 | **[Assembly hot reload](./features/hotreloadassembly.md)** | — | — | **Exclusive** | — | — | **Exclusive** | — |
 | **[Differential Hybrid Execution (DHE)](./features/differentialhybridexecution.md)** | — | — | — | **Exclusive** | — | — | **Exclusive** |

@@ -10,7 +10,7 @@ slug: /business/pro-plus/intro
 
 ## 运行时、内存与代码保护
 
-三个 Plus 产品共用同一套解释器。详见[运行时架构](../features/plus-runtime.md)、[分级 IR](../features/tiered-ir.md)、[内存优化](../features/plus-memory.md)和[代码安全](../features/code-security.md)，以及[性能测试](../performance-tests.md)与[内存测试](../memory-tests.md)。
+三个 Plus 产品共用同一套解释器。详见[运行时架构](../features/plus-runtime.md)、[分级 IR](../features/tiered-ir.md)、[内存优化](../features/plus-memory.md)，以及[性能测试](../performance-tests.md)与[内存测试](../memory-tests.md)。[代码安全](../features/code-security.md)待实现。
 
 ## 试用与采购
 
