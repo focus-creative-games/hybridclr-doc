@@ -319,7 +319,7 @@ Loading supplemental metadata not only significantly increases memory usage (gen
 Supplemented generic functions execute in interpretation mode, which also reduces runtime performance.
 
 After HybridCLR supports `full generic sharing`, supplemental metadata is no longer needed, simplifying the workflow, running AOT generics natively with significantly improved performance, completely solving the above shortcomings of supplemental metadata.
-For detailed documentation, see [Full Generic Sharing](../../business/fullgenericsharing.md).
+For detailed documentation, see [Full Generic Sharing](../../business/features/fullgenericsharing.md).
 
 ## Appendix: Shared Generic Instantiation Examples for AOT Generics
 

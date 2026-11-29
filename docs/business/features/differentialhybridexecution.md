@@ -10,7 +10,7 @@ HybridCLR开创性地实现了 Differential Hybrid Execution(DHE) 差分混合�
 
 :::tip
 
-DHE只包含在**旗舰版**中，具体请见[旗舰版介绍](./ultimate/intro.md)。
+Ultimate 和 Ultimate Plus 提供 DHE。详见 [Ultimate](../ultimate/intro.md) 和 [Ultimate Plus](../ultimate-plus/intro.md)。
 
 :::
 

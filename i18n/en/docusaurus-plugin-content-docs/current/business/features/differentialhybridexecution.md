@@ -10,7 +10,7 @@ HybridCLR pioneered the implementation of Differential Hybrid Execution (DHE) te
 
 :::tip
 
-DHE is only included in the **Ultimate Edition**. For details, please see [Ultimate Edition Introduction](./ultimate/intro.md).
+DHE is available in [Ultimate](../ultimate/intro.md) and [Ultimate Plus](../ultimate-plus/intro.md).
 
 :::
 

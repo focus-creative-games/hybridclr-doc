@@ -51,17 +51,17 @@ slug: /business/reload/manual
 
 ## 完全泛型共享
 
-参见 [完全泛型共享](../fullgenericsharing.md)。
+参见 [完全泛型共享](../features/fullgenericsharing.md)。
 
 ## 代码加密
 
-参见 [代码加固](../basicencryption.md)。
+参见 [代码加固](../features/basicencryption.md)。
 
 ## 控制访问
 
 有时候可能想限制热更新代码能访问的类型和函数的范围，例如沙盒类游戏不想让UGC代码访问文件读取接口，访问控制可以实现这个目标。
 
-详细请阅读文档[访问控制策略](../accesspolicy.md)。
+详细请阅读文档[访问控制策略](../features/accesspolicy.md)。
 
 
 ## 卸载程序集

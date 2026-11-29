@@ -39,6 +39,10 @@
     "message": "Business Edition",
     "description": "The label for category 商业版 in sidebar tutorialSidebar"
   },
+  "sidebar.tutorialSidebar.category.商业版特性": {
+    "message": "Commercial features",
+    "description": "The label for the commercial features category in the documentation sidebar"
+  },
   "sidebar.tutorialSidebar.category.专业版": {
     "message": "Professional Edition",
     "description": "The label for category 专业版 in sidebar tutorialSidebar"

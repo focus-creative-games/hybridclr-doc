@@ -21,7 +21,7 @@ Starting from v8.6.0, the libil2cpp directory has been included in the com.code-
 
 ## Usage
 
-- For enabling full generic sharing, see [Full Generic Sharing](../fullgenericsharing.md)
-- For code encryption, see [Code Hardening](../basicencryption.md)
-- For metadata optimization, see [Metadata Optimization](../metadataoptimization.md)
+- For enabling full generic sharing, see [Full Generic Sharing](../features/fullgenericsharing.md)
+- For code encryption, see [Code Hardening](../features/basicencryption.md)
+- For metadata optimization, see [Metadata Optimization](../features/metadataoptimization.md)
 - Other usage is exactly the same as the community version

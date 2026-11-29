@@ -16,20 +16,20 @@ The following issues are specific to the Professional Edition.
 
 ## With full generic sharing enabled, is supplementary metadata still needed?
 
-No. [Full generic sharing](../fullgenericsharing.md) completely solves the problem of missing AOT
+No. [Full generic sharing](../features/fullgenericsharing.md) completely solves the problem of missing AOT
 generic instantiations, so the [supplementary metadata](../../guide/build/aotgeneric.md) mechanism is no
 longer needed. Existing supplementary metadata configuration can be kept — it causes no conflict,
 but it has no effect anymore.
 
 ## How do package size and memory usage change compared to the Community Edition?
 
-[Metadata optimization](../metadataoptimization.md) significantly reduces metadata memory usage.
+[Metadata optimization](../features/metadataoptimization.md) significantly reduces metadata memory usage.
 For concrete numbers see [Impact on App Size](../../guide/performance/impactonappsize.md) and
 [Impact on App Memory](../../guide/performance/impactonappmemory.md).
 
 ## How can I confirm standard interpretation optimization is active?
 
-[Standard interpretation optimization](../basicoptimization.md) is enabled by default once the
+[Standard interpretation optimization](../features/basicoptimization.md) is enabled by default once the
 Professional Edition package is installed; no extra setup is required. You can verify it by
 comparing against the test project in the [performance report](../../guide/performance/performance.md).
 

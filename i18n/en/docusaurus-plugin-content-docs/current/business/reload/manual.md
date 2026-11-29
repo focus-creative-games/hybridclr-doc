@@ -53,17 +53,17 @@ Starting from v8.6.0, the libil2cpp directory has been included in the com.code-
 
 ## Full Generic Sharing
 
-See [Full Generic Sharing](../fullgenericsharing.md).
+See [Full Generic Sharing](../features/fullgenericsharing.md).
 
 ## Code Encryption
 
-See [Code Protection](../basicencryption.md).
+See [Code Protection](../features/basicencryption.md).
 
 ## Access Control
 
 Sometimes you may want to limit the scope of types and functions that hot update code can access. For example, sandbox games may not want UGC code to access file reading interfaces. Access control can achieve this goal.
 
-Please read the detailed documentation [Access Control Policy](../accesspolicy.md).
+Please read the detailed documentation [Access Control Policy](../features/accesspolicy.md).
 
 ## Unloading Assemblies
 

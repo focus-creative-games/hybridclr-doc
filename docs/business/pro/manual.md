@@ -19,7 +19,7 @@ slug: /business/pro/manual
 
 ## 使用
 
-- 开启完全泛型共享参见 [完全泛型共享](../fullgenericsharing.md)
-- 代码加密参见 [代码加固](../basicencryption.md)
-- 元数据优化参见 [元数据优化](../metadataoptimization.md)
+- 开启完全泛型共享参见 [完全泛型共享](../features/fullgenericsharing.md)
+- 代码加密参见 [代码加固](../features/basicencryption.md)
+- 元数据优化参见 [元数据优化](../features/metadataoptimization.md)
 - 其他用法与社区版本完全相同

@@ -1,17 +1,35 @@
 ---
-title: '商业版合作案例'
-description: '我们已经与业内许多公司进行高级合作，很好地解决了他们的问题。出于商业保密原因，我们只罗列了极有限的愿意公开信息的商业合作伙伴信息。'
+title: '商业合作公司'
 slug: /business/businesscase
 ---
 
-# 商业版合作案例
+# 商业合作公司
 
-我们已经与业内许多公司进行高级合作，很好地解决了他们的问题。出于商业保密原因，我们只罗列了极有限的愿意公开信息的商业合作伙伴信息。
+以下仅列出部分合作公司。
 
-
-|项目|游戏公司|介绍|旗舰版|专业版|热重载版|是否上线|
-|-|-|-|-|-|-|
-|**奇葩战斗家**|雷霆游戏|[iOS](https://apps.apple.com/cn/app/%E5%A5%87%E8%91%A9%E6%88%98%E6%96%97%E5%AE%B6/id1434798394) 11w评论，[taptap](https://www.taptap.cn/app/45981?utm_medium=seo&utm_source=google) 上有169万关注和357万下载。| ✔ ||| ✔ |
-
-
-
+- [腾讯](https://www.tencent.com/en-us/about.html)
+- [网易](https://ir.netease.com/)
+- [字节跳动](https://www.bytedance.com/)
+- [育碧](https://www.ubisoft.com/en-us/company/about-us)
+- [Garena](https://intl.garena.com/)
+- [FunPlus](https://funplus.com/about-funplus/)
+- [沐瞳科技](https://en.moonton.com/)
+- [三七互娱](https://www.37wan.net/)
+- [完美世界](https://www.pwrd.com/cn/index.html)
+- [巨人网络](https://www.ztgame.com/page/view/)
+- [恺英网络](https://kingnet.com/en/about/company)
+- [吉比特](https://www.g-bits.com/zh/)
+- [游族网络](https://www.yoozoo.com/investor)
+- [冰川网络](https://www.q1.com/)
+- [掌趣科技](https://www.ourpalm.com/)
+- [心动公司](https://www.xd.com/)
+- [西山居](https://www.seasungames.cn/)
+- [灵犀互娱](https://www.lingxigames.com/)
+- [竞技世界](https://www.jj.cn/)
+- [途游游戏](https://www.tuyoo.com/about/)
+- [乐元素](https://www.leyuansu.com/)
+- [紫龙游戏](https://www.zilongame.com/)
+- [悠星](https://www.yostar.cn/)
+- [散爆网络](https://sunborngame.com/m/)
+- [青瓷游戏](https://www.qcplay.com/)
+- [雷亚游戏](https://rayark.com/en/about/)

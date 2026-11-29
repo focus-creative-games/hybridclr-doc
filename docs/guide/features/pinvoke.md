@@ -65,7 +65,7 @@ public class HotUpdateLogic
 :::tip
 
 如果你需要在热更新中定义 extern 函数，可以考虑使用商业版的 **DHE（差分混合执行）** 技术，在 DHE 程序集中可以直接定义 extern 函数。
-详见[差分混合执行](../../business/differentialhybridexecution.md)。
+详见[差分混合执行](../../business/features/differentialhybridexecution.md)。
 
 :::
 

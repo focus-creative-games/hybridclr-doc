@@ -15,7 +15,7 @@ Supports all currently supported Unity LTS versions (2019.4.x/2020.3.x/2021.3.x/
 ## Advantages
 
 - Includes all features of the [Professional version](../pro/intro.md)
-- Includes the unique [DHE](../differentialhybridexecution.md) technology, where unchanged code sections perform identically to native code, providing an amazing **3-30** times or even higher performance improvement compared to the community version's pure interpretation approach, achieving **almost native** performance levels overall
+- Includes the unique [DHE](../features/differentialhybridexecution.md) technology, where unchanged code sections perform identically to native code, providing an amazing **3-30** times or even higher performance improvement compared to the community version's pure interpretation approach, achieving **almost native** performance levels overall
 - Supports multi-main package iterative updates. Multiple main packages (v1, v2, ..., vn) can exist simultaneously, all loading the same latest version of hot update code, with newer main packages having better performance.
 
 ## Predictable Effects

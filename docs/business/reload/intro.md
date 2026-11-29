@@ -11,8 +11,8 @@ slug: /business/reload/intro
 ## 优势
 
 - 包含[专业版](../pro/intro.md)的所有功能
-- 支持[热重载技术](./hotreloadassembly.md)
-- 支持[访问控制机制](../accesspolicy.md)，**限定热更新assembly中能访问的函数的集合**。适合UGC游戏中创建沙盒环境，避免恶意玩家代码造成破坏。
+- 支持[热重载技术](../features/hotreloadassembly.md)
+- 支持[访问控制机制](../features/accesspolicy.md)，**限定热更新assembly中能访问的函数的集合**。适合UGC游戏中创建沙盒环境，避免恶意玩家代码造成破坏。
 - 包含两年技术支持
 
 ## 支持的版本

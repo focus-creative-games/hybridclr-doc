@@ -63,7 +63,7 @@ If you upgrade from 8.x to 9.0.0 with extern functions defined in hot update cod
 
 :::tip
 
-If you need to define extern functions in hot update code, consider the commercial **DHE (Differential Hybrid Execution)** technology, which allows extern functions to be defined directly in DHE assemblies. See [Differential Hybrid Execution](../../business/differentialhybridexecution.md).
+If you need to define extern functions in hot update code, consider the commercial **DHE (Differential Hybrid Execution)** technology, which allows extern functions to be defined directly in DHE assemblies. See [Differential Hybrid Execution](../../business/features/differentialhybridexecution.md).
 
 :::
 

@@ -1,0 +1,137 @@
+{
+  "ArrayElementOps": [
+    65,
+    45,
+    32
+  ],
+  "CallAOTFunctions": [
+    561,
+    422,
+    283
+  ],
+  "CallAOTInterfaceFunctions": [
+    791,
+    1188,
+    685
+  ],
+  "CallAOTVirtualFunctions": [
+    682,
+    1051,
+    586
+  ],
+  "CallInterpFunctions": [
+    633,
+    393,
+    155
+  ],
+  "CallInterpInterfaceFunctions": [
+    1857,
+    1721,
+    1893
+  ],
+  "CallInterpVirtualFunctions": [
+    1743,
+    1613,
+    1795
+  ],
+  "ComprehensiveWorkloads": [
+    16757,
+    8767,
+    4985
+  ],
+  "DoubleArithmetics": [
+    1217,
+    338,
+    331
+  ],
+  "FieldOps": [
+    814,
+    443,
+    283
+  ],
+  "FloatArithmetics": [
+    737,
+    214,
+    180
+  ],
+  "IntArithmetics": [
+    731,
+    206,
+    175
+  ],
+  "InterpInlineOps": [
+    1401,
+    1009,
+    369
+  ],
+  "InterpPropertyOps": [
+    637,
+    384,
+    193
+  ],
+  "LongArithmetics": [
+    740,
+    212,
+    256
+  ],
+  "NewInterpObjects": [
+    264,
+    122,
+    96
+  ],
+  "QuickSort": [
+    264,
+    177,
+    94
+  ],
+  "StaticFieldOps": [
+    536,
+    524,
+    286
+  ],
+  "binary_search": [
+    126,
+    83,
+    41
+  ],
+  "crc32_buffer": [
+    7123,
+    3356,
+    1913
+  ],
+  "dictionary_lookup": [
+    10,
+    7,
+    6
+  ],
+  "fibonacci_recur": [
+    280,
+    223,
+    225
+  ],
+  "prime_sieve_segment": [
+    9218,
+    5098,
+    2800
+  ],
+  "suite": [
+    30430,
+    18829,
+    12677
+  ],
+  "intCalculation": [
+    320,
+    114,
+    85
+  ],
+  "intFieldAccess": [
+    127,
+    66,
+    49
+  ],
+  "directInterpreterCall": [
+    170,
+    138,
+    13
+  ]
+}

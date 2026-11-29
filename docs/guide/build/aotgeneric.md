@@ -325,7 +325,7 @@ public class AOTGenericReferences : UnityEngine.MonoBehaviour
 被补充的泛型函数以解释方式执行，还降低了运行性能。
 
 HybridCLR支持`full generic sharing`后，不再需要补充元数据，简化了工作流，以原生方式运行AOT泛型，性能大幅提升，彻底解决了补充元数据的以上缺点。
-详细文档见[完全泛型共享](../../business/fullgenericsharing.md)。
+详细文档见[完全泛型共享](../../business/features/fullgenericsharing.md)。
 
 ## 附录：AOT泛型的共享泛型实例化示例
 
