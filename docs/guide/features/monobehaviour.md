@@ -35,6 +35,14 @@ Unity资源管理系统在反序列化资源中的热更新脚本时，需要满
 **如果将热更新脚本挂载到Resources等随主包的资源上，会发生scripting missing的错误！**但如果先打成assetbundle包，再放到Resources下，运行时加载该随包assetbundle则没有问题。
 :::
 
+## 使用 DefaultExecutionOrder 控制脚本执行顺序
+
+热更新 `MonoBehaviour` 可以像普通 Unity 脚本一样，在类上声明 `[DefaultExecutionOrder(-100)]`。Unity 按不同脚本类型的执行顺序值从小到大调用同一种生命周期回调。未指定执行顺序的脚本使用默认顺序 `0`。为热更新脚本指定执行顺序时，必须在脚本类上声明 `[DefaultExecutionOrder]`。在 **Project Settings > Script Execution Order** 中为热更新脚本设置的顺序不会生效。执行顺序值相同的类型，以及同一脚本类型的多个实例，其相对顺序没有保证。[Unity DefaultExecutionOrder 文档](https://docs.unity3d.com/2022.3/Documentation/ScriptReference/DefaultExecutionOrder.html)
+
+- **`Awake` 和 `Start`**。如果多个热更新组件需要按指定顺序初始化，请把它们预先挂在同一个 Prefab 上，保持所属 GameObject 处于激活状态，并让组件在实例化时已启用。先用 `Assembly.Load` 加载热更新 DLL，再加载包含该 Prefab 的 AssetBundle，最后通过一次 `Instantiate` 创建整批组件。以 Unity 2021.3 的实现为例，这条路径会按脚本执行顺序处理该批组件的 `Awake`，并按该顺序注册 `Start`。例如，在 Prefab 上按 `+100`、`0`、`-100` 挂载三个组件，预期它们各自的 `Awake` 和 `Start` 都按 `-100`、`0`、`+100` 执行。初始化期间应避免改变这些组件的启用状态或所属对象的激活状态。
+- **运行时逐个添加或启用组件**。在激活的 GameObject 上逐个调用 `AddComponent` 时，组件会分别初始化和进入调度。已经执行的 `Awake` 不会因稍后添加更高优先级的组件而重新排序，`Start` 也可能沿用注册先后。组件在不同时间创建或启用时，应使用显式初始化流程来满足跨组件的初始化依赖。
+- **`Update`**。当这些组件都处于激活且启用状态，并在同一帧参与 `Update` 调度时，Unity 会按脚本执行顺序值调用各组件的 `Update`。每种生命周期回调独立排序，组件的 `Start` 会在它首次 `Update` 之前执行。[Unity 生命周期顺序](https://docs.unity3d.com/2022.3/Documentation/Manual/ExecutionOrder.html) · [Script Execution Order](https://docs.unity3d.com/2022.3/Documentation/Manual/class-MonoManager.html)
+
 ## assembly列表文件
 
 当前支持的Unity版本中，assembly列表保存在`ScriptingAssemblies.json`文件中。

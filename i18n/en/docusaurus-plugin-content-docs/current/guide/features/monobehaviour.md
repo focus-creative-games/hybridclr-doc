@@ -30,6 +30,14 @@ Only hot update assets are restricted to be packaged as AB bundles; there are no
 **If hot update scripts are attached to assets like Resources that ship with the main package, scripting missing errors will occur!** However, if you first package them as AssetBundle packages and then place them under Resources, loading that bundled AssetBundle at runtime works fine.
 :::
 
+## Control script execution order with DefaultExecutionOrder
+
+Declare `[DefaultExecutionOrder(-100)]` on a hot update `MonoBehaviour` class just as you would on any Unity script. Unity invokes each kind of lifecycle callback in ascending execution order across script types. Scripts without a specified order use `0`. To specify the execution order of a hot update script, declare `[DefaultExecutionOrder]` on its class. Values set for hot update scripts in **Project Settings > Script Execution Order** have no effect. The relative order is unspecified for types with the same value or for multiple instances of the same type. [Unity DefaultExecutionOrder documentation](https://docs.unity3d.com/2022.3/Documentation/ScriptReference/DefaultExecutionOrder.html)
+
+- **`Awake` and `Start`.** To initialize several hot update components in order, attach them to the same prefab ahead of time. Keep their GameObjects active and their components enabled at instantiation. Load the hot update DLL with `Assembly.Load`, load the AssetBundle containing the prefab, and create the components together in a single `Instantiate` call. In the Unity 2021.3 implementation, this path processes `Awake` for the batch in script execution order and registers `Start` in that order. For example, with components listed as `+100`, `0`, and `-100` in the prefab, the expected order is `-100`, `0`, then `+100` for each callback. Keep the components enabled and their GameObjects active throughout initialization.
+- **Adding or enabling components individually at runtime.** When you call `AddComponent` repeatedly on an active GameObject, Unity initializes and schedules each component separately. Adding a higher-priority component later cannot reorder an `Awake` that already ran, and `Start` may follow registration order. Use an explicit initialization sequence when components depend on each other and are created or enabled at different times.
+- **`Update`.** When the components are active, enabled, and scheduled for `Update` in the same frame, Unity invokes their `Update` callbacks in script execution order. Unity orders each kind of lifecycle callback separately and calls each component's `Start` before its first `Update`. [Unity lifecycle order](https://docs.unity3d.com/2022.3/Documentation/Manual/ExecutionOrder.html) · [Script Execution Order](https://docs.unity3d.com/2022.3/Documentation/Manual/class-MonoManager.html)
+
 ## Assembly List File
 
 In the Unity versions currently supported, the assembly list is saved in the `ScriptingAssemblies.json` file.
