@@ -1,0 +1,245 @@
+{
+  "tutorialSidebar": [
+    {
+      "type": "doc",
+      "label": "介绍",
+      "id": "intro"
+    },
+    {
+      "type": "category",
+      "label": "开始使用",
+      "link": {
+        "type": "generated-index",
+        "slug": "/start"
+      },
+      "collapsed": false,
+      "items": [
+        "start/quickstart",
+        "start/monobehaviour",
+        "start/generic"
+      ]
+    },
+    {
+      "type": "category",
+      "label": "使用指南",
+      "link": {
+        "type": "generated-index",
+        "slug": "/guide"
+      },
+      "collapsed": true,
+      "items": [
+        {
+          "type": "category",
+          "label": "安装与配置",
+          "link": {
+            "type": "generated-index",
+            "slug": "/guide/setup"
+          },
+          "collapsed": true,
+          "items": [
+            "guide/setup/supported-platforms-and-unity-versions",
+            "guide/setup/install",
+            "guide/setup/projectsettings",
+            "guide/setup/hotupdateassemblysetting",
+            "guide/setup/hybridclr-unity-package",
+            "guide/setup/ai-skills"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "编译与构建",
+          "link": {
+            "type": "generated-index",
+            "slug": "/guide/build"
+          },
+          "collapsed": true,
+          "items": [
+            "guide/build/compileassembly",
+            "guide/build/runhotupdatecodes",
+            "guide/build/buildpipeline",
+            "guide/build/buildwebgl",
+            "guide/build/codestriping",
+            "guide/build/aotgeneric",
+            "guide/build/methodbridge"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "特性与集成",
+          "link": {
+            "type": "generated-index",
+            "slug": "/guide/features"
+          },
+          "collapsed": true,
+          "items": [
+            "guide/features/monobehaviour",
+            "guide/features/pinvoke",
+            "guide/features/monopinvokecallback",
+            "guide/features/dots",
+            "guide/features/workwithscriptlanguage",
+            "guide/features/codeobfuscation"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "性能与内存",
+          "link": {
+            "type": "generated-index",
+            "slug": "/guide/performance"
+          },
+          "collapsed": true,
+          "items": [
+            "guide/performance/performance",
+            "guide/performance/performance-testcases",
+            "guide/performance/memory",
+            "guide/performance/impactonappsize",
+            "guide/performance/impactonappmemory"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "进阶实践",
+          "link": {
+            "type": "generated-index",
+            "slug": "/guide/practice"
+          },
+          "collapsed": true,
+          "items": [
+            "guide/practice/bestpractice",
+            "guide/practice/migratefromnetstandard"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "商业版",
+      "link": {
+        "type": "generated-index",
+        "slug": "/business"
+      },
+      "collapsed": true,
+      "items": [
+        "business/intro",
+        "business/differentialhybridexecution",
+        "business/fullgenericsharing",
+        "business/metadataoptimization",
+        "business/hotfix",
+        "business/assemblyloadoptimization",
+        "business/crashreport",
+        "business/basicoptimization",
+        "business/advancedoptimization",
+        "business/basicencryption",
+        "business/advancedencryption",
+        "business/accesspolicy",
+        "business/businesscase",
+        {
+          "type": "category",
+          "label": "专业版",
+          "link": {
+            "type": "generated-index",
+            "slug": "/pro"
+          },
+          "collapsed": true,
+          "items": [
+            "business/pro/intro",
+            "business/pro/quickstart",
+            "business/pro/manual",
+            "business/pro/freetrial",
+            "business/pro/commonerrors"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "旗舰版",
+          "link": {
+            "type": "generated-index",
+            "slug": "/ultimate"
+          },
+          "collapsed": true,
+          "items": [
+            "business/ultimate/intro",
+            "business/ultimate/quickstart-unchecked",
+            "business/ultimate/build",
+            "business/ultimate/loadassembly",
+            "business/ultimate/use-in-codes",
+            "business/ultimate/multidheassemblies",
+            "business/ultimate/dhao",
+            "business/ultimate/metaversionworkflow",
+            "business/ultimate/dhaoworkflow",
+            "business/ultimate/manual",
+            "business/ultimate/injectrules",
+            "business/ultimate/retargetmetadata",
+            "business/ultimate/freetrial",
+            "business/ultimate/commonerrors"
+          ]
+        },
+        {
+          "type": "category",
+          "label": "热重载版",
+          "link": {
+            "type": "generated-index",
+            "slug": "/reload"
+          },
+          "collapsed": true,
+          "items": [
+            "business/reload/intro",
+            "business/reload/hotreloadassembly",
+            "business/reload/quickstart",
+            "business/reload/manual",
+            "business/reload/modifydll",
+            "business/reload/freetrial",
+            "business/reload/commonerrors"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "参考",
+      "link": {
+        "type": "generated-index",
+        "slug": "/reference"
+      },
+      "collapsed": true,
+      "items": [
+        "reference/notsupportedfeatures",
+        "reference/faq",
+        "reference/commonerrors",
+        "reference/issue",
+        "reference/il2cppbugs",
+        "reference/changelog"
+      ]
+    },
+    {
+      "type": "category",
+      "label": "实现原理",
+      "link": {
+        "type": "generated-index",
+        "slug": "/principle"
+      },
+      "collapsed": true,
+      "items": [
+        "principle/architecture",
+        "principle/sourceinspect"
+      ]
+    },
+    {
+      "type": "category",
+      "label": "社区与支持",
+      "link": {
+        "type": "generated-index",
+        "slug": "/community"
+      },
+      "collapsed": true,
+      "items": [
+        "community/otherhelp",
+        "community/businesscase",
+        "community/related-projects",
+        "community/roadmap",
+        "community/donate",
+        "community/contactme"
+      ]
+    }
+  ]
+}
