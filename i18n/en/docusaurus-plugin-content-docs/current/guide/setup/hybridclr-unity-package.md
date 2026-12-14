@@ -354,7 +354,11 @@ Low-level HybridCLR helpers. Common APIs:
 
 - `LoadImageErrorCode LoadMetadataForAOTAssembly(byte[] dllBytes, HomologousImageMode mode)` loads a supplementary-metadata assembly.
 - `PreJitMethod` / `PreJitClass` pre-compile interpreter methods to reduce first-run cost.
-- `GetInterpreterThreadObjectStackSize` / `SetInterpreterThreadObjectStackSize` and related runtime option accessors.
+- Object, frame, and exception-flow stacks now have separate main-thread initial, worker-thread initial, and maximum capacities. See [RuntimeApi and RuntimeOptionId](../../reference/runtime-api.md) for signatures, enum IDs, and 9.x migration.
+
+### ProfilerApi
+
+Community 10.x adds `HybridCLR.ProfilerApi` for metadata, interpreted method memory, and translation timings. Check `ProfilerApi.IsSupported()` in the target IL2CPP Player. See the [ProfilerApi reference](../../reference/profiler-api.md) and [sampling guide](../performance/memory.md#profilerapi-sampling).
 
 ### ReversePInvokeWrapperGenerationAttribute
 

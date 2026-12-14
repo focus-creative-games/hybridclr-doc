@@ -12,6 +12,22 @@ HybridCLR运行时消耗内存主要分为几部分：
 - 加载补充元数据、热更新程序集消耗的元数据内存
 - 解释执行过程中产生的内存
 
+## 使用 ProfilerApi 采样 {#profilerapi-sampling}
+
+在目标 IL2CPP Player 中，分别在加载热更新 DLL 前、加载后、执行代表性负载后采集快照。对比时保持构建配置和采样点一致。常规采样使用 `scanLive: false`，需要重扫存活解释方法时，在受控检查点使用 `scanLive: true`。
+
+```csharp
+using HybridCLR;
+using UnityEngine;
+
+if (ProfilerApi.IsSupported())
+{
+    Debug.Log(ProfilerApi.CaptureSnapshotJson(scanLive: false));
+}
+```
+
+用 `PeImageBytes` 比较加载的 PE 镜像内存，用 `ImiLiveSlabBytes` 比较解释方法 slab 占用，结合 `TransformTimeNs` 和 `TransformCount` 区分翻译耗时与翻译次数。进程 PSS 单独采集。指标单位和可用性见 [ProfilerApi 参考](../../reference/profiler-api.md)。
+
 ## 初始化消耗内存
 
 元数据模块、解释器模块、指令翻译模块均消耗了一些内存，其中解释器模块的桥接函数注册占了绝大多数。视项目大小，初始化过程会消耗1M或更多内存。

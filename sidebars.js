@@ -216,6 +216,8 @@ const sidebars = {
       },
       collapsed: true,
       items: [
+        'reference/runtime-api',
+        'reference/profiler-api',
         'reference/notsupportedfeatures',
         'reference/faq',
         'reference/commonerrors',

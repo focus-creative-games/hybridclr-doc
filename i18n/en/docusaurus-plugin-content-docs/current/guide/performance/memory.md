@@ -12,6 +12,22 @@ HybridCLR runtime memory consumption mainly consists of several parts:
 - Metadata memory consumed by loading supplemental metadata and hot update assemblies
 - Memory generated during interpretation execution
 
+## Sampling with ProfilerApi {#profilerapi-sampling}
+
+In the target IL2CPP Player, take snapshots before loading hot-update DLLs, after loading, and after running a representative workload. Keep the build configuration and checkpoints consistent. Start with `scanLive: false` for ordinary snapshots. Use `scanLive: true` at a controlled checkpoint to rescan live interpreted methods.
+
+```csharp
+using HybridCLR;
+using UnityEngine;
+
+if (ProfilerApi.IsSupported())
+{
+    Debug.Log(ProfilerApi.CaptureSnapshotJson(scanLive: false));
+}
+```
+
+Compare `PeImageBytes` for loaded PE images and `ImiLiveSlabBytes` for interpreted method slab memory. Read `TransformTimeNs` together with `TransformCount` to distinguish translation cost from the number of translations. Collect process PSS separately. See [ProfilerApi](../../reference/profiler-api.md) for metric units and availability.
+
 ## Initialization Memory Consumption
 
 The metadata module, interpreter module, and instruction translation module all consume some memory, with the interpreter module's bridge function registration accounting for the majority. Depending on project size, the initialization process will consume 1M or more memory.

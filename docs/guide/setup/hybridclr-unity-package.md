@@ -365,7 +365,11 @@ Consistent要求与裁剪后的dll精确一致，而`Generate/All`中生成的�
 
 - `LoadImageErrorCode LoadMetadataForAOTAssembly(byte[] dllBytes, HomologousImageMode mode)` 用于加载补充元数据assembly。
 - `PreJitMethod` / `PreJitClass` 用于预编译解释器方法，降低首次执行开销。
-- `GetInterpreterThreadObjectStackSize` / `SetInterpreterThreadObjectStackSize` 等运行时选项读写接口。
+- 对象栈、帧栈和异常流程栈可分别设置主线程初始容量、工作线程初始容量及上限。签名、枚举值和 9.x 迁移说明见 [RuntimeApi 与 RuntimeOptionId](../../reference/runtime-api.md)。
+
+### ProfilerApi
+
+社区版 10.x 新增 `HybridCLR.ProfilerApi`，可观察元数据、解释方法内存和翻译耗时。采样前先在目标 IL2CPP Player 调用 `ProfilerApi.IsSupported()`。详见 [ProfilerApi 参考](../../reference/profiler-api.md)和[采样流程](../performance/memory.md#profilerapi-sampling)。
 
 ### ReversePInvokeWrapperGenerationAttribute
 

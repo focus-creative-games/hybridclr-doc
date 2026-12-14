@@ -263,7 +263,7 @@ public class AOTGenericReferences : UnityEngine.MonoBehaviour
         {
             byte[] dllBytes = dllAB.LoadAsset<TextAsset>(aotDllName).bytes;
             // 执行补充元数据时内部会自动将dllBytes复制一份，调用完成后请不要将dllBytes保存，造成无谓的内存浪费
-            int err = HybridCLR.RuntimeApi.LoadMetadataForAOTAssembly(dllBytes, HomologousImageMode.SuperSet);
+            var err = HybridCLR.RuntimeApi.LoadMetadataForAOTAssembly(dllBytes, HomologousImageMode.SuperSet);
               Debug.Log($"LoadMetadataForAOTAssembly:{aotDllName}. ret:{err}");
         }
     }
