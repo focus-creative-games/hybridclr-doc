@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_website=self.webpackChunkmy_website||[]).push([[18902],{17628:e=>{e.exports=JSON.parse('{"title":"Guides","slug":"/guide","permalink":"/en/docs/9.x/guide","navigation":{"previous":{"title":"Using Generics","permalink":"/en/docs/9.x/beginner/generic"},"next":{"title":"Setup & Configuration","permalink":"/en/docs/9.x/guide/setup"}}}')}}]);

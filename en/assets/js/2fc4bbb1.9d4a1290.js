@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_website=self.webpackChunkmy_website||[]).push([[91291],{53781:e=>{e.exports=JSON.parse('{"title":"Hot Reload Edition","slug":"/reload","permalink":"/en/docs/reload","navigation":{"previous":{"title":"Introduction","permalink":"/en/docs/business/pro-plus/intro"},"next":{"title":"Introduction","permalink":"/en/docs/business/reload/intro"}}}')}}]);

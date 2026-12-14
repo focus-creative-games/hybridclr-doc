@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_website=self.webpackChunkmy_website||[]).push([[85367],{34591:e=>{e.exports=JSON.parse('{"title":"\u4e13\u4e1a\u7248","slug":"/pro","permalink":"/docs/pro","navigation":{"previous":{"title":"\u4ecb\u7ecd","permalink":"/docs/business/intro"},"next":{"title":"\u4ecb\u7ecd","permalink":"/docs/business/pro/intro"}}}')}}]);

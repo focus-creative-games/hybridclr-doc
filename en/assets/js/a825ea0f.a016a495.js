@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_website=self.webpackChunkmy_website||[]).push([[8458],{58792:e=>{e.exports=JSON.parse('{"title":"Getting Started","slug":"/start","permalink":"/en/docs/9.x/start","navigation":{"previous":{"title":"HybridCLR","permalink":"/en/docs/9.x/intro"},"next":{"title":"Quick Start Guide","permalink":"/en/docs/9.x/beginner/quickstart"}}}')}}]);
