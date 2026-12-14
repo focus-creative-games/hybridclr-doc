@@ -8,13 +8,11 @@ import AndroidMemoryChart from '@site/src/components/AndroidMemoryChart';
 
 **Test platform: Android ARM64 · OnePlus 9R · Android 14**
 
-[View and reproduce the performance and memory tests on GitHub](https://github.com/focus-creative-games/business-vs-community)
-
 Each edition ran three cold launches with the same 37.3 MiB hot-update workload and full PreJit for 2,050 classes. The table includes measured and estimated process PSS. Measured values are medians from Android `dumpsys meminfo`.
 
 <AndroidMemoryChart english />
 
-| Checkpoint | Tier 0 slab bytes reclaimed | Community | Pro | Pro Plus |
+| Checkpoint | Tier 0 interpreter memory reclaimed | Community | Pro | Pro Plus |
 | --- | ---: | ---: | ---: | ---: |
 | After full PreJit and forced GC (measured) | 0% | 469.09 MiB | 419.58 MiB | 370.33 MiB |
 | After near-complete reclamation (measured) | Near-complete | — | — | 382.93 MiB |
@@ -22,13 +20,14 @@ Each edition ran three cold launches with the same 37.3 MiB hot-update workload 
 | All freed memory returned to Android (estimated) | 80% | — | — | 295.93 MiB |
 | All freed memory returned to Android (estimated) | Near-complete | — | — | 277.33 MiB |
 
-At T4, all **131,074** interpreted methods in Pro Plus were Tier 0, with **92.99 MiB** of method slab allocations. After idle reclamation, published slabs fell to **0.00 MiB**, with at most **one** method still awaiting release across the three launches. T5 was captured after a three-second wait. Measured process PSS covers the Unity Player, the test workload, and allocator pages still resident in the process.
 
-The model subtracts the selected share of Tier 0 slab bytes from each launch's full Tier 0 PSS and takes the median. It assumes that each freed byte reduces process PSS by the same amount and holds other costs at the baseline. The near-complete row approximates bytes freed from the drop in published slab bytes. A small number of methods may still be pending release.
+Estimates assume that reclaimed Tier 0 interpreter memory returns in full to the operating system, with other memory usage held constant. The near-complete scenario is approximate.
 
 **Measured reduction.** After full PreJit and forced GC, Pro Plus process PSS was **21.1%** lower than Community and **11.7%** lower than Pro.
 
-**Estimated reduction.** If all reclaimed slab memory returns to Android, process PSS is projected to fall by **12.6%**, **20.1%**, and **25.1%** after 50%, 80%, and near-complete reclamation, respectively, relative to measured Pro Plus PSS at full Tier 0.
+**Measured after reclamation.** Pro Plus process PSS after near-complete reclamation was 382.93 MiB, **3.4% higher** than its 370.33 MiB pre-reclamation baseline.
+
+**Estimated reduction.** The three reclamation scenarios yield estimated reductions of **12.6%, 20.1%, and 25.1%**, respectively, relative to measured Pro Plus PSS before reclamation (370.33 MiB). Relative to measured Community and Pro PSS, the estimated reduction ranges are **31.0%–40.9%** and **22.8%–33.9%**, respectively.
 
 ### Android native heap
 

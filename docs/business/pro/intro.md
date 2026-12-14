@@ -1,22 +1,27 @@
 ---
 title: '介绍'
-description: '专业版提供了一些社区版本所不支持的高级特性，适合对内存和包体要求较高或者有一定性能压力的场合，如WebGL游戏。'
 slug: /business/pro/intro
 ---
 
 # 介绍
 
-专业版提供了一些社区版本所不支持的高级特性，适合对内存和包体要求较高或者有**一定性能压力**的场合，如WebGL游戏。
+**当社区版已经能满足热更新需求，但热更新逻辑开始挤占帧时间、启动时间或内存时，专业版就是针对这些开销的升级。** 它加快解释执行与程序集加载，并减少热更新元数据占用。
 
-## 优势
+在一加 9R 上，76 项解释执行用例合计，专业版的速度是社区版的 **1.62 倍**。独立内存实测中，进程 PSS 从社区版的 **469.09 MiB** 降到 **419.58 MiB**。 [性能测试](../performance-tests.md) · [内存测试](../memory-tests.md)
 
-- 支持[完全泛型共享](../features/fullgenericsharing.md)技术，不再需要补充元数据了
-- 包含[元数据优化](../features/metadataoptimization.md)技术，显著优化了元数据内存
-- 包含 **[标准解释优化](../features/basicoptimization.md)**，极大提升了解释性能。以数值计算指令为例，使用标准解释优化技术后性能有了质的飞跃，是原来的**280%-735%**！像一些特殊代码如typeof指令的性能，提升了1000%以上。
-- 支持[Hotfix动态热修复](../features/hotfix.md)技术
-- 支持代码加密，更安全
-- 包含一年技术支持
+## 核心特性
 
-## 支持的版本
+- [标准解释执行优化](../features/basicoptimization.md)
+- [商业版元数据优化](../features/metadataoptimization.md)
+- [代码加固](../features/basicencryption.md)
+- [完全泛型共享](../features/fullgenericsharing.md)
+- [程序集加载优化](../features/assemblyloadoptimization.md)
+- [动态热修复](../features/hotfix.md)
+- [含解释器堆栈的崩溃日志](../features/crashreport.md)
 
-支持所有当前受支持的 Unity LTS 版本（2019.4.x/2020.3.x/2021.3.x/2022.3.x/**6000.x.y**） 和 团结引擎所有版本。
+## 实测对比
+
+- [性能测试](../performance-tests.md)
+- [内存测试](../memory-tests.md)
+
+[咨询报价与试用](mailto:business@code-philosophy.com)

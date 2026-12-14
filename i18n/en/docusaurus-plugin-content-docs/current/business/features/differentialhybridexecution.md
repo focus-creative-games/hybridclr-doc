@@ -1,42 +1,26 @@
 ---
-title: 'Differential Hybrid Execution'
-description: 'HybridCLR pioneered the implementation of Differential Hybrid Execution (DHE) technology.'
+title: 'Differential Hybrid Execution (DHE)'
 slug: /business/differentialhybridexecution
 ---
 
-# Differential Hybrid Execution
+# Differential Hybrid Execution (DHE)
 
-HybridCLR pioneered the implementation of Differential Hybrid Execution (DHE) technology. It allows arbitrary additions, deletions, and modifications to AOT DLLs, intelligently running changed or new classes and functions in interpreter mode while unchanged classes and functions run in AOT mode, making hot-updated game logic performance essentially reach native AOT levels.
+**DHE lets eligible methods shipped with the app retain native AOT performance when they are unchanged by a hot update, while changed or added logic can be delivered through the update.** Ultimate and Ultimate Plus provide this capability for projects that ship frequent code updates and have tight CPU and frame-time budgets.
 
-:::tip
+## What it solves
 
-DHE is available in [Ultimate](../ultimate/intro.md) and [Ultimate Plus](../ultimate-plus/intro.md).
+Suppose an action game updates an event screen and reward rules while its combat loop, collision calculations, and frequently called AI logic stay much the same. Eligible combat hot spots can keep their original native performance while players get the new event logic. If the update also rewrites a core combat method, overall performance should be evaluated with that change in place.
 
-:::
+| Project need | Benefit |
+| --- | --- |
+| Gameplay with a strict frame budget | Unchanged hot spots can retain native performance, reducing the impact of content updates on frame time. |
+| Frequent changes to selected business logic | Teams can ship new events, UI, or rules while preserving native performance in other frequently executed code. |
+| Several shipped app builds in circulation | Multiple app builds can receive the same latest hot-update content. How much native performance each retains depends on its differences from that update. |
 
-## Principle
+## When to choose it
 
-Assemblies marked as DHE are also packaged into the main build, then the latest hot update DLL is loaded at runtime. During execution, when calling a function from a DHE assembly, if the function hasn't changed, it directly calls the native AOT implementation; otherwise, it executes the latest code interpretively.
-Since in practice, two versions often don't modify too much code, DHE can achieve performance levels close to native.
+The overall gain depends on **whether the update changes CPU hot spots**. A small number of changed methods can matter if they account for a large share of execution time. Compare frame time and CPU hot spots for both a typical content update and a representative update that changes core gameplay. The [interpreter performance tests](../performance-tests.md) describe the interpreter path. A dedicated end-to-end DHE comparison is pending.
 
-## Features and Advantages
+For unloading and replacing complete gameplay modules in the same app session, see [Assembly hot reload](./hotreloadassembly.md).
 
-- Unchanged code parts have identical performance to native, providing an amazing **3-30x** or higher improvement compared to pure interpretation versions, with overall performance nearly reaching native levels.
-- Allows arbitrary code changes with minimal code intrusion and almost no special considerations. Usage is similar to the community version.
-- Simple workflow that doesn't require manually marking which functions have changed like xxxfix solutions - tools handle everything automatically.
-- Lower transformation cost for projects compared to pure hot update versions. For example, extern functions can be defined directly in DHE assemblies, whereas in pure hot update assemblies they must be moved into an AOT module.
-- Native code is fully included in the package, significantly reducing the risk of iOS App Store rejection.
-
-## Unsupported Features
-
-- No code from the DHE-corresponding AOT assembly can be executed before loading DHE hot update code. This means DHE doesn't support differential hybrid for basic libraries like mscorlib, but supports differential hot updates for traditional hot update assemblies.
-- Due to the first limitation, `[InitializeOnLoadMethod]` and `Script Execution Order settings` are not supported in DHE assemblies.
-- DHE scripts cannot be attached to bundled assets, including Resources.
-- Cannot add new extern functions through hot updates in DHE assemblies.
-
-## dhao Files
-
-The dhao file is the core concept of DHE technology. It contains offline-calculated information about changed types and functions in the latest hot update DLL. At runtime, the system directly uses information from the dhao file to decide whether to use the latest interpreted version or directly call the original AOT function when executing a hot update function.
-Offline-calculated dhao files are crucial for DHE technology. Without dhao files, the original AOT DLL would need to be carried additionally, and the cost of calculating function changes would be extremely high.
-
-By comparing the latest hot update DLL with the AOT DLL generated during packaging, changed types and functions are calculated offline and saved as dhao files. Therefore, for the DHE mechanism to work correctly, it must rely on the correctness of the dhao file, which in turn depends on accurately providing the latest hot update DLL and the AOT DLL generated during packaging.
+[Ultimate](../ultimate/intro.md) · [Ultimate Plus](../ultimate-plus/intro.md)

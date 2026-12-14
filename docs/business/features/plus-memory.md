@@ -1,9 +1,17 @@
 ---
-title: 'Plus 运行时内存优化'
+title: '解释器内存优化与回收'
 ---
 
-# Plus 运行时内存优化
+import AndroidMemoryChart from '@site/src/components/AndroidMemoryChart';
 
-Plus 压缩解释函数体与 `InterpMethodInfo` 函数头，并优化 IL2CPP 运行时容器的内存占用。无用解释函数支持回收，评估时应在相同负载下记录回收前后的内存。Ultimate Plus 还可通过 DHE 直接调用 AOT 实现，这部分函数无需分配解释函数体。对比报告按程序集加载、PreJit、GC 后及回收前后分阶段采样，并记录 DLL 大小和节省字节数。
+# 解释器内存优化与回收
 
-[内存测试](../memory-tests.md)
+降低大型热更新程序集的运行时内存开销，并支持回收闲置解释函数占用的内存，适用于多个模块轮流活跃的项目。一加 9R 的实测负载下，专业增强版 的进程 PSS 较社区版低 21.1%，较 Pro 低 11.7%。详表同时给出回收后的实测与估算。
+
+## 适用场景
+
+区分程序集加载后的内存、热点运行期间的峰值和模块闲置后的占用。回收后的收益还受设备和其他运行时内存影响，评估时可关注业务阶段切换后的进程 PSS。
+
+<AndroidMemoryChart />
+
+[三版本内存对比](../memory-tests.md)

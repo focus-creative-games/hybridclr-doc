@@ -52,7 +52,7 @@ const config = {
           lastVersion: 'current',
           versions: {
             current: {
-              label: '9.x',
+              label: '10.x',
             },
           }
           // Please change this to your repo.

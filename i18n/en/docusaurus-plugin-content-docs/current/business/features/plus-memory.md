@@ -1,9 +1,17 @@
 ---
-title: 'Plus runtime memory optimization'
+title: 'Interpreter memory and reclamation'
 ---
 
-# Plus runtime memory optimization
+import AndroidMemoryChart from '@site/src/components/AndroidMemoryChart';
 
-Plus reduces memory for interpreter bodies, `InterpMethodInfo` headers, and IL2CPP runtime containers. Unused interpreter code can be reclaimed. Compare memory before and after reclamation with the same workload. Ultimate Plus also avoids interpreter body allocation for methods executed through AOT under DHE. The report samples assembly loading, PreJit, post-GC, and reclamation and records DLL size and bytes saved.
+# Interpreter memory and reclamation
 
-[Memory tests](../memory-tests.md)
+Reduces runtime memory for large hot-update assemblies and supports reclaiming memory from idle interpreted methods, useful when modules alternate between active and idle. In the OnePlus 9R workload, Pro Plus process PSS was 21.1% below Community and 11.7% below Pro. The report includes measured and modeled reclamation results.
+
+## Where it helps
+
+Distinguish memory after assembly load, peak usage during hot execution, and memory after modules become idle. Reclamation gains also depend on the device and other runtime memory, so compare process PSS at equivalent workload transitions.
+
+<AndroidMemoryChart english={true} />
+
+[Memory comparison](../memory-tests.md)

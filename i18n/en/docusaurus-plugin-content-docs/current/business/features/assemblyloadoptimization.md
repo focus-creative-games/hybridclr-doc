@@ -1,13 +1,14 @@
 ---
-title: 'Assembly::Load Loading Optimization'
-description: 'The commercial version optimizes Assembly::Load loading time from several aspects, ultimately reducing Assembly::Load time to 20% of the original.'
+title: 'Assembly loading optimization'
 slug: /business/assemblyloadoptimization
 ---
 
-# Assembly::Load Loading Optimization
+# Assembly loading optimization
 
-The commercial version optimizes Assembly::Load loading time from several aspects, ultimately reducing Assembly::Load time to **20%** of the original.
+Reduces time spent loading hot-update assemblies, useful for projects with tight startup budgets or several on-demand modules. Gains depend on assembly sizes and device.
 
-- Optimized InterpreterImage::InitRuntimeMetadatas code
-- Lazily initialized some time-consuming metadata that doesn't need immediate initialization
+## Where it helps
 
+Typical beneficiaries include loading gameplay logic before entering a mode and switching large modules during a session. Compare the relevant stage of the player flow across device classes and assembly sizes.
+
+A dedicated three-edition benchmark for this feature is pending.

@@ -1,8 +1,11 @@
 ---
-title: 'IL2CPP global metadata encryption'
+title: 'IL2CPP global metadata protection'
 ---
 
-# IL2CPP global metadata encryption
+# IL2CPP global metadata protection
 
-Global metadata encryption protects `global-metadata.dat` in the IL2CPP player. Hot-update DLLs can also use code obfuscation and metadata protection. Build and release the encrypted asset with its matching runtime, then verify cold startup and updates across versions.
+Protects player metadata and makes type and member information harder to inspect directly. Confirm coverage for the relevant product.
 
+## Where it helps
+
+It is relevant when player type and member information is also in scope. Evaluate main-player and hot-update packages separately.

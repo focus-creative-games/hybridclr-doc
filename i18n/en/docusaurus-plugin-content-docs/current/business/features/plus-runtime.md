@@ -1,9 +1,11 @@
 ---
-title: 'Plus runtime architecture'
+title: 'Next-generation runtime'
 ---
 
-# Plus runtime architecture
+# Next-generation runtime
 
-The redesigned runtime gives assembly loading, method transformation, and interpretation clearer responsibilities. The three Plus products use the same interpreter and share the runtime improvements.
+A shared foundation for the three Plus products that helps teams diagnose assembly-loading and execution issues in large hot-update projects. Evaluate stability with your own workloads and target platforms.
 
-[Performance tests](../performance-tests.md) and [Memory tests](../memory-tests.md)
+## Where it helps
+
+This is most relevant to projects with many hot-update assemblies, frequent releases, or several maintained branches. Evaluate assembly-loading behavior, execution errors, and time to diagnose production issues.

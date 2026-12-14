@@ -1,9 +1,17 @@
 ---
-title: 'Tiered IR and interpreter optimization'
+title: 'Tiered interpreter optimization'
 ---
 
-# Tiered IR and interpreter optimization
+import AndroidPerformanceChart from '@site/src/components/AndroidPerformanceChart';
 
-The runtime converts IL into the interpreter’s intermediate representation (IR). Short instructions encode common operations compactly, while long instructions accommodate larger operands or additional information. Tiered optimization can apply deeper passes to hot methods. Measure first-use transformation and execution separately from warmed-up execution, and record the active tier and optimization settings.
+# Tiered interpreter optimization
 
-[Performance tests](../performance-tests.md)
+Reduces the CPU cost of frequently executed hot-update code, including arithmetic, field access, and frequent calls. Across 76 interpreter cases, Pro Plus ran 2.40× as fast as Community and 1.49× as fast as Pro.
+
+## Where it helps
+
+Start with the workload category that most closely matches your hot paths. Calls, arithmetic, and sorting see different gains, and aggregate speedup varies with the mix.
+
+<AndroidPerformanceChart english={true} />
+
+[Performance comparison](../performance-tests.md)

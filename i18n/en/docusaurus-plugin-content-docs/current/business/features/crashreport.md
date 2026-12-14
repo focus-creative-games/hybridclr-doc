@@ -1,9 +1,12 @@
 ---
-title: 'Crash Logs with Interpreter Stack Information'
-description: 'This feature has been removed from all HybridCLR editions.'
+title: 'Crash reports with interpreter stacks'
 slug: /business/crashreport
 ---
 
-# Crash Logs with Interpreter Stack Information
+# Crash reports with interpreter stacks
 
-This feature has been removed from all HybridCLR editions.
+Provides call context for hot-update code in crash investigations, helping teams locate the affected module and method.
+
+## Where it helps
+
+When a crash only affects a particular hot-update release, the interpreter stack helps associate the failure with the relevant logic. Diagnostic value depends on log completeness and identifying the deployed release.

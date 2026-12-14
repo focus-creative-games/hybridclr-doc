@@ -10,13 +10,28 @@ import AndroidPerformanceChart from '@site/src/components/AndroidPerformanceChar
 
 HybridCLR offers commercial products and technical services for different game development needs.
 
-## Core features
+## Which edition fits your project?
 
-- [Tiered IR and interpreter optimization](./features/tiered-ir.md) gives hot code deeper optimization passes.
-- [Runtime memory optimizations](./features/plus-memory.md) reduce memory used by interpreter function bodies and metadata, and support reclamation of unused interpreter code.
-- [Code security](./features/code-security.md) is pending implementation in the Plus editions.
-- **[Assembly hot reload](./features/hotreloadassembly.md)** is exclusive to **HotReload and HotReload Plus**. It lets projects unload and replace assemblies at runtime.
-- **[Differential Hybrid Execution (DHE)](./features/differentialhybridexecution.md)** is exclusive to **Ultimate and Ultimate Plus**. Eligible unchanged functions continue to execute as native AOT code.
+### Pro family — More headroom for hot-update code
+
+- **[Pro](./pro/intro.md)** fits teams already shipping with Community whose interpreted code is taking up frame time or whose assembly loading is slowing startup. It improves execution and assembly loading and reduces metadata memory. Across 76 interpreter cases on OnePlus 9R, Pro ran **1.62×** as fast as Community.
+- **[Pro Plus](./pro-plus/intro.md)** builds on Pro with the shared Plus upgrades. It gives hot-updated combat rules, gameplay scripts, and data processing more CPU and memory headroom in mobile projects.
+
+### HotReload family — Change game modes within the same session
+
+- **[HotReload](./reload/intro.md)** fits mini-game collections, UGC, and replaceable game modes. A player can leave Game A, return to the lobby, and enter Game B. The app can unload Game A’s assembly and offer an updated version on the next visit. Eligible assemblies can release most of their metadata on unload, and [access control](./features/accesspolicy.md) can limit which host functions a UGC module can call. [Compatibility and memory reclamation](./features/hotreloadassembly.md)
+- **[HotReload Plus](./hotreload-plus/intro.md)** builds on HotReload with the same shared Plus upgrades. It fits projects that switch modes frequently and also need to lower CPU or memory overhead in the active mode.
+
+### Ultimate family — Keep unchanged hot spots running at native speed
+
+- **[Ultimate](./ultimate/intro.md)** is for projects with strict performance requirements. [Differential Hybrid Execution (DHE)](./features/differentialhybridexecution.md) preserves **100% of native AOT performance** for eligible methods that remain unchanged after an update. Overall performance can stay close to native when an event, UI, or rule update leaves combat, physics, or AI hot spots intact. Ultimate also includes commercial code hardening and memory optimization.
+- **[Ultimate Plus](./ultimate-plus/intro.md)** builds on Ultimate with the same shared Plus upgrades. It fits projects that update core gameplay frequently. Eligible unchanged methods retain native speed, and updated logic that needs interpretation runs faster on the Plus interpreter.
+
+## The same runtime upgrades in all three Plus editions
+
+Pro Plus, HotReload Plus, and Ultimate Plus each build on their corresponding commercial edition and share the same [new runtime](./features/plus-runtime.md), [tiered interpreter optimization](./features/tiered-ir.md), and [interpreter memory optimization and reclamation](./features/plus-memory.md). Choose the edition family by the capabilities your project needs, then consider Plus based on its CPU and memory budgets.
+
+Across the same 76 interpreter cases on OnePlus 9R, the Plus interpreter ran **2.40×** as fast as Community and **1.49×** as fast as Pro. In the separate memory test, Pro Plus process PSS was **370.33 MiB**, **21.1%** below Community and **11.7%** below Pro. [Performance tests](./performance-tests.md) · [Memory tests](./memory-tests.md)
 
 ## Compare products
 
@@ -76,8 +91,13 @@ Each Release APK ran three cold launches on OnePlus 9R with the same 37.3 MiB ho
 | --- | ---: | ---: | ---: |
 | After full PreJit and forced GC (measured) | 469.09 MiB | 419.58 MiB | 370.33 MiB |
 | After near-complete reclamation (measured) | — | — | 382.93 MiB |
+| After 50% Tier 0 reclamation (estimated) | — | — | 323.83 MiB |
+| After 80% Tier 0 reclamation (estimated) | — | — | 295.93 MiB |
+| After near-complete Tier 0 reclamation (estimated) | — | — | 277.33 MiB |
 
-Assuming all reclaimed Tier 0 slab memory returns to Android, estimated Pro Plus process PSS is **323.83 MiB** after 50% reclamation, **295.93 MiB** after 80%, and **277.33 MiB** after near-complete reclamation. See the [Memory tests](./memory-tests.md).
+**Estimated PSS reduction across the three Tier 0 reclamation scenarios:** 31.0%–40.9% vs. Community, 22.8%–33.9% vs. Pro, and 12.6%–25.1% vs. the measured Pro Plus baseline before reclamation.
+
+Estimates assume all reclaimed Tier 0 interpreter memory returns to Android. See the [Memory tests](./memory-tests.md).
 
 ## Enterprise technical support
 

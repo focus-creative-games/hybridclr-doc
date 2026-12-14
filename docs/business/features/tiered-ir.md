@@ -1,9 +1,17 @@
 ---
-title: '分级 IR 与解释执行优化'
+title: '分级解释执行优化'
 ---
 
-# 分级 IR 与解释执行优化
+import AndroidPerformanceChart from '@site/src/components/AndroidPerformanceChart';
 
-运行时将 IL 转换为解释器执行的中间表示（IR）。短指令用于压缩常见操作的编码，长指令覆盖需要更大操作数或更多信息的场景。Tier 分级允许对热点函数应用更深入的优化。评估时应分别测量首次转换及执行、预热后的稳态执行，并注明实际生效的 Tier 与优化配置。
+# 分级解释执行优化
 
-[性能测试](../performance-tests.md)
+降低高频热更新代码的 CPU 开销，适用于数值运算、字段访问和频繁调用。76 项解释执行用例合计，专业增强版 速度是社区版的 2.40 倍、Pro 的 1.49 倍。
+
+## 适用场景
+
+功能选择时可优先看最接近项目热点的分类。高频调用、数值计算和排序的收益幅度不同，综合倍率也会随用例权重变化。
+
+<AndroidPerformanceChart />
+
+[三版本性能对比](../performance-tests.md)

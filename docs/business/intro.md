@@ -10,19 +10,34 @@ import AndroidPerformanceChart from '@site/src/components/AndroidPerformanceChar
 
 我们提供多种高端商业版本及可灵活定制的技术服务，满足游戏项目在各种应用场景下的需求。
 
-## 核心特性
+## 你的项目适合哪款商业版？
 
-- [Tier 分级 IR 与解释执行优化](./features/tiered-ir.md)对热点代码应用更深入的优化，适合关注热更新 CPU 开销的项目。
-- [运行时内存优化](./features/plus-memory.md)压缩解释函数体和元数据，并支持回收无用解释函数。
-- [代码安全](./features/code-security.md)。Plus 产品中的该项能力待实现。
-- **[程序集热重载](./features/hotreloadassembly.md)** 由 **HotReload 和 HotReload Plus** 提供，支持在运行中卸载和替换程序集。
-- **[差分混合执行（DHE）](./features/differentialhybridexecution.md)** 由 **Ultimate 和 Ultimate Plus** 提供，让符合条件的未改动函数继续执行 AOT 原生代码。
+### 专业系列：给热更新代码留出更多性能余量
+
+- **[专业版](./pro/intro.md)**适合已经用社区版上线、但解释执行开始挤占帧时间，或程序集加载拖慢启动的项目。专业版加快解释执行和程序集加载，并降低元数据内存。在一加 9R 上，76 项解释执行用例合计速度达到社区版的 **1.62 倍**。
+- **[专业增强版](./pro-plus/intro.md)**在专业版基础上应用共用的增强方案。若战斗规则、玩法脚本或数据处理大量运行在热更新程序集里，增强版能给这些逻辑争取更多 CPU 和内存余量，尤其适合移动端项目。
+
+### 热重载系列：玩家留在同一个应用里，玩法可以独立切换
+
+- **[热重载版](./reload/intro.md)**适合小游戏合集、UGC 和可替换玩法。玩家离开玩法 A 回到大厅时，可以卸载 A 的程序集，再进入玩法 B。下次返回 A，还可以直接体验新版。符合条件的程序集卸载后可释放大部分程序集元数据；[访问控制](./features/accesspolicy.md)可约束 UGC 模块能调用的宿主能力。 [热重载的限制与卸载内存](./features/hotreloadassembly.md)
+- **[热重载增强版](./hotreload-plus/intro.md)**在热重载版基础上应用同一套增强方案。适合经常切换玩法、而当前活跃的玩法本身也有 CPU 或内存压力的项目。
+
+### 旗舰系列：热更新后，让未改动的热点继续以原生速度运行
+
+- **[旗舰版](./ultimate/intro.md)**主要面向有严格性能要求的项目。[差分混合执行（DHE）](./features/differentialhybridexecution.md)让热更新后符合条件且未改动的方法保持 **100% 的原生 AOT 执行性能**。如果更新主要改动活动、界面或规则，战斗、物理和 AI 等主要热点基本未变，应用整体就有机会保持接近原生的性能。旗舰版还提供商业版的代码加固与内存优化。
+- **[旗舰增强版](./ultimate-plus/intro.md)**在旗舰版基础上应用同一套增强方案。适合核心玩法也经常迭代的项目：未改动的合格方法继续以原生速度运行，此次改动中需要解释执行的逻辑也能跑得更快。
+
+## 三款增强版共用同一套运行时升级
+
+专业增强版、热重载增强版和旗舰增强版分别基于对应的商业版本，采用相同的[新一代运行时](./features/plus-runtime.md)、[分级解释执行优化](./features/tiered-ir.md)和[解释器内存优化与回收](./features/plus-memory.md)。选型时先按需求选专业、热重载或旗舰系列，再根据 CPU 与内存预算选择是否升级增强版。
+
+在一加 9R 的同一套 76 项解释执行用例中，增强版解释器的合计速度达到社区版的 **2.40 倍**、专业版的 **1.49 倍**。独立内存测试中，专业增强版进程 PSS 为 **370.33 MiB**，较社区版低 **21.1%**，较专业版低 **11.7%**。 [性能测试](./performance-tests.md) · [内存测试](./memory-tests.md)
 
 ## 产品对比
 
 HybridCLR 提供六款商业产品。可按项目的运行时预算、程序集生命周期和执行方式选择。
 
-| 能力 | 社区版 | [Pro](./pro/intro.md) | [HotReload](./reload/intro.md) | [Ultimate](./ultimate/intro.md) | [Pro Plus](./pro-plus/intro.md) | [HotReload Plus](./hotreload-plus/intro.md) | [Ultimate Plus](./ultimate-plus/intro.md) |
+| 能力 | 社区版 | [专业版](./pro/intro.md) | [热重载版](./reload/intro.md) | [旗舰版](./ultimate/intro.md) | [专业增强版](./pro-plus/intro.md) | [热重载增强版](./hotreload-plus/intro.md) | [旗舰增强版](./ultimate-plus/intro.md) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 解释执行 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | [完全泛型共享](./features/fullgenericsharing.md) | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -39,9 +54,9 @@ HybridCLR 提供六款商业产品。可按项目的运行时预算、程序集�
 | **[程序集热重载](./features/hotreloadassembly.md)** | — | — | **独有** | — | — | **独有** | — |
 | **[差分混合执行（DHE）](./features/differentialhybridexecution.md)** | — | — | — | **独有** | — | — | **独有** |
 
-**独有**表示该能力只由对应产品系列提供。程序集热重载为 HotReload 系列独有，DHE 为 Ultimate 系列独有。**旧实现**表示原商业产品使用的技术，Plus 的对应能力见表中链接。
+**独有**表示该能力只由对应产品系列提供。程序集热重载为 热重载版系列独有，DHE 为 旗舰版系列独有。**旧实现**表示原商业产品使用的技术，Plus 的对应能力见表中链接。
 
-三个 Plus 产品共用[新运行时、解释器和代码保护能力](./features/plus-runtime.md)。报价和试用请[联系商务](#联系我们)。
+三个 Plus 产品共用[新运行时与解释器](./features/plus-runtime.md)。报价和试用请[联系商务](#联系我们)。
 
 ### 价格标准
 
@@ -58,9 +73,9 @@ HybridCLR 提供六款商业产品。可按项目的运行时预算、程序集�
 
 **测试平台为 Android ARM64，设备为一加 9R。**
 
-在一加 9R 上，**Pro Plus 的 76 项解释执行用例合计耗时较社区版降低约 58%，较专业版降低约 33%**。
+在一加 9R 上，**76 项解释执行用例合计，专业增强版的速度是社区版的 2.40 倍、专业版的 1.49 倍**。
 
-专业版、HotReload 和 Ultimate 共用同一套解释器，在相同负载和配置下的解释执行性能一致。Pro Plus、HotReload Plus 和 Ultimate Plus 也共用同一套 Plus 解释器。Ultimate 和 Ultimate Plus 使用 DHE 时，符合 AOT 执行条件的未修改函数直接执行原生代码，性能与原生 AOT 一致。下图衡量的是解释执行路径。 [了解 DHE](./features/differentialhybridexecution.md)
+专业版、热重载版和旗舰版 共用同一套解释器，在相同负载和配置下的解释执行性能一致。专业增强版、热重载增强版和旗舰增强版也共用同一套 Plus 解释器。旗舰版和旗舰增强版使用 DHE 时，符合 AOT 执行条件的未修改函数直接执行原生代码，性能与原生 AOT 一致。下图衡量的是解释执行路径。 [了解 DHE](./features/differentialhybridexecution.md)
 
 <AndroidPerformanceChart />
 
@@ -76,8 +91,13 @@ HybridCLR 提供六款商业产品。可按项目的运行时预算、程序集�
 | --- | ---: | ---: | ---: |
 | 全量 PreJit 和强制 GC 后（实测） | 469.09 MiB | 419.58 MiB | 370.33 MiB |
 | 近全量回收后（实测） | — | — | 382.93 MiB |
+| Tier 0 回收 50% 后（估算） | — | — | 323.83 MiB |
+| Tier 0 回收 80% 后（估算） | — | — | 295.93 MiB |
+| Tier 0 近全量回收后（估算） | — | — | 277.33 MiB |
 
-假设 Tier 0 回收的 slab 内存全部归还系统，Pro Plus 回收 50%、80% 和近全量后的进程 PSS 估算分别为 **323.83 MiB**、**295.93 MiB** 和 **277.33 MiB**。详见[内存测试](./memory-tests.md)。
+**三档 Tier 0 回收的进程 PSS 估算降幅**为较社区版低 **31.0%–40.9%**，较专业版低 **22.8%–33.9%**，较专业增强版回收前的实测基线低 **12.6%–25.1%**。
+
+估算假设回收的 Tier 0 解释函数内存全部归还系统。详见[内存测试](./memory-tests.md)。
 
 ## 企业技术支持
 

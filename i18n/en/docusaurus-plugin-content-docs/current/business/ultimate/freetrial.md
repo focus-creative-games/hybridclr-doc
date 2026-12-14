@@ -1,24 +1,8 @@
 ---
-title: 'Free Trial'
-description: "Compatibility and requirements for the HybridCLR Ultimate Edition 9.0.0 free trial."
+title: 'Ultimate customer documentation'
 slug: /business/ultimate/freetrial
 ---
 
-# Free Trial
+# Ultimate customer documentation
 
-The HybridCLR Ultimate Edition free trial is based on **HybridCLR 9.0.0**.
-
-## Compatibility
-
-- Unity version **2022.3.62f3**.
-- Unity Editor runs on **Windows or macOS**.
-- Choose a separate trial package for your target platform. The **Android package** supports arm64-v8a. The **iOS package** supports ARM64 devices with the Device SDK.
-- In Player Settings, disable **Use Incremental GC**.
-- **Release** builds only. Disable **Development Build** and related options, including **Profiler (Autoconnect Profiler and Deep Profiling)** and **Script Debugging**.
-- Code protection is unavailable in the trial.
-
-## Trial Rules
-
-- Only for enterprise users
-- You can repeat the free trial as needed. Technical support costs extra.
-- Each player session has a randomized **10–15 minute** trial limit. After the limit, some hot-update functionality stops working. Use this package for evaluation.
+Technical guides are provided with the commercial product. See the [product overview](./intro.md) for capabilities and edition selection.

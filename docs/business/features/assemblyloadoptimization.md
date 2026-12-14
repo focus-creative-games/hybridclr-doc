@@ -1,13 +1,14 @@
 ---
-title: 'Assembly::Load加载优化'
-description: '商业化版本从以几个方面优化了Assembly::Load加载时间，最终将Assembly::Load时间减少为原来的20%。'
+title: '程序集加载优化'
 slug: /business/assemblyloadoptimization
 ---
 
-# Assembly::Load加载优化
+# 程序集加载优化
 
-商业化版本从以几个方面优化了Assembly::Load加载时间，最终将Assembly::Load时间减少为原来的**20%**。
+缩短热更新程序集加载所占用的时间，适合启动预算紧张或按需加载多个模块的项目。收益取决于程序集规模和设备。
 
-- 优化InterpreterImage::InitRuntimeMetadatas的代码
-- 延迟初始化了了部分耗时并且不需要立即初始化的metadata
+## 适用场景
 
+典型受益场景包括进入玩法前加载逻辑、在会话中切换大型模块。关注加载发生在玩家流程的哪个阶段，并把设备性能与程序集大小纳入对比。
+
+这项能力的专项三方对比数据待补充。

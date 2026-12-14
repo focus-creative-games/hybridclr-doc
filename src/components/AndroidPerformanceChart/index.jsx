@@ -62,7 +62,7 @@ export default function AndroidPerformanceChart({section = 'overview', english =
   const step = maximum > 5 ? 5 : 1;
   const scale = Math.max(5, Math.ceil(maximum / step) * step);
   const ticks = Array.from({length: scale / step + 1}, (_, index) => index * step);
-  const editions = english ? ['Community', 'Pro', 'Pro Plus'] : ['社区版', '专业版', '专业版 Plus'];
+  const editions = english ? ['Community', 'Pro', 'Pro Plus'] : ['社区版', '专业版', '专业增强版'];
   return (
     <figure className={styles.chart}>
       <figcaption className={styles.caption}>
