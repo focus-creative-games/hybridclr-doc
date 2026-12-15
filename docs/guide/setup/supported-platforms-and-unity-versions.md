@@ -1,6 +1,6 @@
 ---
 title: '支持的Unity版本和平台'
-description: '支持所有当前受支持的 Unity LTS 版本（2019.4.x/2020.3.x/2021.3.x/2022.3.x/**6000.x.y**）和团结引擎所有版本，并且支持所有il2cpp支持的平台。'
+description: 'HybridCLR 10.x 支持 Unity 2022.3.x / 6000.0.x / 6000.3.x / 6000.7.x 和团结引擎。 支持 IL2CPP 平台。'
 slug: /basic/supportedplatformanduniyversion
 ---
 
@@ -8,7 +8,13 @@ slug: /basic/supportedplatformanduniyversion
 
 ## 兼容的Unity版本
 
-支持 2019起的所有Unity LTS 版本（2019.4.x/2020.3.x/2021.3.x/2022.3.x/**6000.x.y**）和团结引擎所有版本。
+HybridCLR 10.x 支持 Unity 2022.3.x / 6000.0.x / 6000.3.x / 6000.7.x 和团结引擎。
+
+| HybridCLR 系列 | 支持的 Unity 6000 系列 |
+| --- | --- |
+| 8.x | 6000.0.x / 6000.3.x / 6000.5.x |
+| 9.x | 6000.0.x / 6000.3.x |
+| 10.x | 6000.0.x / 6000.3.x / 6000.7.x |
 
 :::warning
 
@@ -24,7 +30,7 @@ slug: /basic/supportedplatformanduniyversion
 提前完成合并，并且在下个版本发布。
 :::
 
-尽管我们只支持LTS版本，由于il2cpp小版本之间变化不大，非LTS系列的小版本仍然可能是能工作的，你只需要先切到一个最近能支持的小版本完成HybridCLR安装，再切回当前版本即可。
+对于超出所列支持范围的 Unity 版本，如果 IL2CPP 改动较小，仍有可能正常运行。你只需要先切到一个最近能支持的小版本完成HybridCLR安装，再切回当前版本即可。
 如果某个小版本非我们标准支持版本，也可以联系我们提供[商业化服务](../../business/intro.md)。
 
 ## 支持的平台

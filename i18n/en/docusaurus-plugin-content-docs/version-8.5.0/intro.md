@@ -38,7 +38,7 @@ Welcome to embrace modern native C# hot update technology!!!
 
 ## Supported Versions and Platforms
 
-- Supports all LTS versions including 2019.4.x, 2020.3.x, 2021.3.x, 2022.3.x, 2023.2.x, and **6000.x.y** series
+- HybridCLR 8.x supports Unity 2019.4.x, 2020.3.x, 2021.3.x, 2022.3.x, 2023.2.x, 6000.0.x, 6000.3.x, 6000.5.x.
 - Supports all platforms that il2cpp supports
 - Supports Unity Engine and HarmonyOS platforms
 

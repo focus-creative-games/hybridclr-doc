@@ -1,7 +1,7 @@
 
 # Supported Unity Versions and Platforms
 
-HybridCLR has stably supported the 2019.4.x, 2020.3.x, 2021.3.x, 2022.3.x LTS series and testing versions like 2023.2.x, 6000.x.y, and supports all platforms supported by il2cpp.
+HybridCLR 8.x supports Unity 2019.4.x, 2020.3.x, 2021.3.x, 2022.3.x, 2023.2.x, 6000.0.x, 6000.3.x, 6000.5.x, and all platforms supported by IL2CPP.
 
 ## Compatible Unity Versions
 
@@ -11,14 +11,16 @@ HybridCLR also supports Unity 2017-2018, but this is not included in the communi
 
 :::
 
-For maintenance cost considerations, HybridCLR only supports LTS series versions.
+Supported Unity series for HybridCLR 8.x:
 
 - 2019.4.x
 - 2020.3.x
 - 2021.3.x
 - 2022.3.x
 - 2023.2.x
-- 6000.x.y
+- 6000.0.x
+- 6000.3.x
+- 6000.5.x
 
 :::tip
 
@@ -26,7 +28,7 @@ We regularly merge the latest Unity version's il2cpp code into the il2cpp_plus r
 complete the merge ahead of time and release it in the next version.
 :::
 
-Although we only support LTS versions, since there are minimal changes between il2cpp minor versions, non-LTS series minor versions may still work. You just need to first switch to a recent supported minor version to complete HybridCLR installation, then switch back to your current version.
+Unity versions outside the listed support range may still work when their IL2CPP changes are small. You just need to first switch to a recent supported minor version to complete HybridCLR installation, then switch back to your current version.
 If a certain minor version is not our standard supported version, you can also contact us for [commercial services](../business/intro.md).
 
 ## Supported Platforms

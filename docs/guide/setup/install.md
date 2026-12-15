@@ -1,6 +1,6 @@
 ---
 title: '安装'
-description: '支持所有当前受支持的 Unity LTS 版本（2019.4.x/2020.3.x/2021.3.x/2022.3.x/**6000.x.y**）和团结引擎所有版本。'
+description: 'HybridCLR 10.x 支持 Unity 2022.3.x / 6000.0.x / 6000.3.x / 6000.7.x 和团结引擎。'
 slug: /basic/install
 ---
 
@@ -8,7 +8,7 @@ slug: /basic/install
 
 ## 安装兼容的Unity版本
 
-支持所有当前受支持的 Unity LTS 版本（2019.4.x/2020.3.x/2021.3.x/2022.3.x/**6000.x.y**）和团结引擎所有版本。
+HybridCLR 10.x 支持 Unity 2022.3.x / 6000.0.x / 6000.3.x / 6000.7.x 和团结引擎。 兼容范围详见[支持的 Unity 版本和平台](supported-platforms-and-unity-versions.md)。
 
 :::warning
 自 **v9.0.0** 版本起，移除了对 Unity **2019.4.x / 2020.3.x / 2021.3.x** 的支持，同时移除了对 6000.5.x 的支持（6000.5.x 不是LTS版本）。
@@ -35,7 +35,7 @@ slug: /basic/install
 v3.0.0 之前的包名叫 `com.focus-creative-games.hybridclr_unity`。
 :::
 
-`v9.0.0`及更新的版本只支持 Unity 2022.3.x、6000.x.y（不含6000.5.x）。如果需要使用 Unity **2019.4.x / 2020.3.x / 2021.3.x**，请选择 **v8.x.y** 系列版本。
+使用 Unity 2022.3.x / 6000.0.x / 6000.3.x / 6000.7.x 时，请选择 HybridCLR 10.x。使用 Unity 2019.4.x / 2020.3.x / 2021.3.x 或 6000.5.x 时，请选择 HybridCLR 8.x。
 
 这些版本都有大量线上项目验证，已经很稳定，不必纠结哪个更好，一般来说越新的版本修复了更多bug、优化更多，使用体验更好。
 

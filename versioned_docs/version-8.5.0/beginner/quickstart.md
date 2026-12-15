@@ -15,10 +15,10 @@
 ### 安装Unity
 
 :::caution
-HybridCLR支持Unity 2019-6000的所有LTS版本，如果当前使用的版本不在以下推荐版本中，请参考[安装HybridCLR](/basic/install.md)文档。
+HybridCLR 8.x 在 Unity 6000 系列中支持 6000.0.x、6000.3.x、6000.5.x。版本选择参见[安装 HybridCLR](/basic/install.md)。
 :::
 
-- 安装 2019.4.40、2020.3.26+、 2021.3.0+、2022.3.0+、6000.0.0+ 中任一版本
+- 安装 2019.4.40、2020.3.26+、 2021.3.0+、2022.3.0+、6000.0.x、6000.3.x、6000.5.x 中任一版本
 - 根据你所用的操作系统，安装过程中选择模块时，必须选中 `Windows Build Support(IL2CPP)`或`Mac Build Support(IL2CPP)`。
 
 ![select il2cpp modules](/img/hybridclr/select_il2cpp_modules.jpg)

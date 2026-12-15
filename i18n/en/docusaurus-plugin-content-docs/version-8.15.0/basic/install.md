@@ -3,7 +3,7 @@
 
 ## Install Compatible Unity Version
 
-Supports any version from 2019.4.x, 2020.3.x, 2021.3.x, 2022.3.x, 6000.x.y. We recommend installing versions 2019.4.40, 2020.3.26+, 2021.3.x, 2022.3.x, 6000.x.y.
+Supports any version from 2019.4.x, 2020.3.x, 2021.3.x, 2022.3.x, 6000.0.x, 6000.3.x, 6000.5.x. We recommend installing versions 2019.4.40, 2020.3.26+, 2021.3.x, 2022.3.x, 6000.0.x, 6000.3.x, 6000.5.x.
 
 :::tip
 If your version is 2019.4.0-2019.4.39, **you need to first switch to version 2019.4.40 to complete the HybridCLR installation, then switch back to your current version**.

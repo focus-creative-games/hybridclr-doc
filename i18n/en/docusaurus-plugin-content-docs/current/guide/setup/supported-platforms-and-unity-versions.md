@@ -1,6 +1,6 @@
 ---
 title: 'Supported Unity Versions and Platforms'
-description: 'Supports all currently supported Unity LTS versions (2019.4.x/2020.3.x/2021.3.x/2022.3.x/**6000.x.y**) and all Tuanjie Engine versions, and supports every platform il2cpp supports.'
+description: 'HybridCLR 10.x supports Unity 2022.3.x / 6000.0.x / 6000.3.x / 6000.7.x and Tuanjie Engine. Supports IL2CPP platforms.'
 slug: /basic/supportedplatformanduniyversion
 ---
 
@@ -8,7 +8,13 @@ slug: /basic/supportedplatformanduniyversion
 
 ## Compatible Unity Versions
 
-Supports all Unity LTS versions since 2019 (2019.4.x/2020.3.x/2021.3.x/2022.3.x/**6000.x.y**) and all Tuanjie Engine versions.
+HybridCLR 10.x supports Unity 2022.3.x / 6000.0.x / 6000.3.x / 6000.7.x and Tuanjie Engine.
+
+| HybridCLR series | Supported Unity 6000 series |
+| --- | --- |
+| 8.x | 6000.0.x / 6000.3.x / 6000.5.x |
+| 9.x | 6000.0.x / 6000.3.x |
+| 10.x | 6000.0.x / 6000.3.x / 6000.7.x |
 
 :::warning
 
@@ -24,7 +30,7 @@ We regularly merge the latest Unity version's il2cpp code into the il2cpp_plus r
 complete the merge ahead of time and release it in the next version.
 :::
 
-Although we only support LTS versions, since there are minimal changes between il2cpp minor versions, non-LTS series minor versions may still work. You just need to first switch to a recent supported minor version to complete HybridCLR installation, then switch back to your current version.
+Unity versions outside the listed support range may still work when their IL2CPP changes are small. You just need to first switch to a recent supported minor version to complete HybridCLR installation, then switch back to your current version.
 If a certain minor version is not our standard supported version, you can also contact us for [commercial services](../../business/intro.md).
 
 ## Supported Platforms

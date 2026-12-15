@@ -21,12 +21,12 @@ slug: /beginner/quickstart
 ### 安装Unity
 
 :::caution
-支持所有当前受支持的 Unity LTS 版本（2019.4.x/2020.3.x/2021.3.x/2022.3.x/**6000.x.y**）和团结引擎所有版本，如果当前使用的版本不在以下推荐版本中，请参考[安装HybridCLR](../guide/setup/install.md)文档。
+HybridCLR 10.x 支持 Unity 2022.3.x / 6000.0.x / 6000.3.x / 6000.7.x 和团结引擎。 版本选择参见[安装 HybridCLR](../guide/setup/install.md)。
 
 Unity **2019.4.x / 2020.3.x / 2021.3.x** 的支持已在 **v9.0.0** 中移除，如果需要使用这些版本，请使用 **v8.x.y** 系列版本。
 :::
 
-- 安装 2022.3.0+、2023.2.0+、6000.0.0+ 中任一版本
+- 安装以下任一 Unity 系列的版本：2022.3.x / 6000.0.x / 6000.3.x / 6000.7.x
 - 根据你所用的操作系统，安装过程中选择模块时，必须选中 `Windows Build Support(IL2CPP)`或`Mac Build Support(IL2CPP)`。
 
 ![select il2cpp modules](/img/hybridclr/select_il2cpp_modules.jpg)

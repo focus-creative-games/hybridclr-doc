@@ -15,10 +15,10 @@ Please ensure the hot update process works correctly on the Standalone platform 
 ### Installing Unity
 
 :::caution
-HybridCLR supports all LTS versions of Unity from 2019 to 6000. If your current version is not among the recommended versions below, please refer to the [Installing HybridCLR](/basic/install.md) documentation.
+HybridCLR 8.x supports Unity 6000.0.x, 6000.3.x, 6000.5.x in the 6000 family. See [Installing HybridCLR](/basic/install.md) for version recommendations.
 :::
 
-- Install any of the following versions: 2019.4.40, 2020.3.26+, 2021.3.0+, 2022.3.0+, 6000.0.0+
+- Install any of the following versions: 2019.4.40, 2020.3.26+, 2021.3.0+, 2022.3.0+, 6000.0.x, 6000.3.x, 6000.5.x
 - When selecting modules during installation based on your operating system, you must select `Windows Build Support(IL2CPP)` or `Mac Build Support(IL2CPP)`.
 
 ![select il2cpp modules](/img/hybridclr/select_il2cpp_modules.jpg)

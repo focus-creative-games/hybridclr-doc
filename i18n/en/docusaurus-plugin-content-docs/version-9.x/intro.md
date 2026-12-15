@@ -44,7 +44,7 @@ Welcome to embrace modern native C# hot update technology!!!
 
 ## Supported Versions and Platforms
 
-- Supports all LTS versions: 2019.4.x/2020.3.x/2021.3.x/2022.3.x and **6000.x.y** (excluding 6000.5.x)
+- HybridCLR 9.x supports Unity 2022.3.x / 6000.0.x / 6000.3.x and Tuanjie Engine.
 - Supports all platforms that il2cpp supports
 - Supports all Tuanjie Engine versions, as well as Tuanjie-exclusive platforms such as HarmonyOS, automotive, and mini-games
 

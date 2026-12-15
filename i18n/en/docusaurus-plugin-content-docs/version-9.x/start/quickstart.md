@@ -21,12 +21,12 @@ Please ensure the hot update process works correctly on the Standalone platform 
 ### Installing Unity
 
 :::caution
-Supports all currently supported Unity LTS versions (2019.4.x/2020.3.x/2021.3.x/2022.3.x/**6000.x.y**) and all Tuanjie Engine versions. If your current version is not among the recommended versions below, please refer to the [Installing HybridCLR](../guide/setup/install.md) documentation.
+HybridCLR 9.x supports Unity 2022.3.x / 6000.0.x / 6000.3.x and Tuanjie Engine. See [Installing HybridCLR](../guide/setup/install.md) for version guidance.
 
 Support for Unity **2019.4.x / 2020.3.x / 2021.3.x** was removed in **v9.0.0**. If you need these versions, use the **v8.x.y** series.
 :::
 
-- Install any of the following versions: 2022.3.0+, 2023.2.0+, 6000.0.0+
+- Install Unity from one of these series: 2022.3.x / 6000.0.x / 6000.3.x
 - When selecting modules during installation based on your operating system, you must select `Windows Build Support(IL2CPP)` or `Mac Build Support(IL2CPP)`.
 
 ![select il2cpp modules](/img/hybridclr/select_il2cpp_modules.jpg)
