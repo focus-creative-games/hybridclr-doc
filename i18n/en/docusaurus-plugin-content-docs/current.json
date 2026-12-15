@@ -1,7 +1,7 @@
 {
   "version.label": {
-    "message": "Next",
-    "description": "The label for version current"
+    "message": "10.x",
+    "description": "The label for version 10.x"
   },
   "sidebar.tutorialSidebar.doc.介绍": {
     "message": "Introduction",

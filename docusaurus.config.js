@@ -54,6 +54,9 @@ const config = {
             current: {
               label: '10.x',
             },
+            '9.x': {
+              label: '9.x',
+            },
           }
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
